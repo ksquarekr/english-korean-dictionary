@@ -1,0 +1,30 @@
+name: Wrong or missing meaning / 틀리거나 빠진 뜻
+description: Report a mistake in an entry. 한국어로 쓰셔도 됩니다.
+title: "[word] "
+body:
+  - type: input
+    id: word
+    attributes:
+      label: Word / 단어
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong / 문제
+      options:
+        - A meaning is wrong / 뜻이 틀림
+        - A common meaning is missing / 흔한 뜻이 빠짐
+        - The order is off / 순서가 이상함
+        - A phrase or pattern / 숙어나 문형
+        - A label or countability mark / 라벨이나 가산 표시
+        - Something else / 기타
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: The line, and what it should say / 해당 뜻과 고칠 내용
+      description: Please do not paste text from another dictionary. 다른 사전의 글을 그대로 붙여 넣지 말아 주세요.
+    validations:
+      required: true
