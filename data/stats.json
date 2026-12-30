@@ -1,14 +1,14 @@
 {
- "release": "en-2026.12.6",
+ "release": "en-2026.12.7",
  "headwords": 10000,
- "senses": 42278,
- "phrases": 15435,
+ "senses": 42267,
+ "phrases": 15439,
  "patterns": 4818,
  "forms": 2303,
  "senses_by_source": {
-  "oewn": 35948,
-  "hand": 5572,
+  "oewn": 35934,
+  "hand": 5576,
   "wikidata": 647,
-  "webster": 111
+  "webster": 110
  }
 }

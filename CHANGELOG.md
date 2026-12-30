@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.1
+
+A second AI pass read all 10,000 entries again. Built from dictionary release `en-2026.12.7`.
+
+- Meanings that hold only in a set phrase now name it: *due* → `(due to의 꼴로) ~ 때문에`.
+- Wrong lines removed or corrected, among them *shortly* "잠시", *rail* as a transitive verb, and *diverse* marked as archaic.
+- Neutral phrases (*get ready*, *stand by*) no longer carry the label `derogatory`; other labels corrected.
+- When a sense is split into `vt` and `vi`, its patterns now point to the `vt` line.
+- Both READMEs: clearer wording, and drug slang listed among what is left out.
+
 ## 2026.12 (first public release)
 
 - The 10,000 most common headwords of the 술술리딩 English-Korean Dictionary, each reviewed as a whole entry by AI.
