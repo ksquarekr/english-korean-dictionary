@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026.12.5
+
+A pass for missing meanings. Built from dictionary release `en-2026.12.11`.
+
+- 40,591 sense lines, up from 39,087. One AI reader listed the meanings of each of the 10,000 words without seeing the entry, a second looked for each one in the entry, and a separate judge decided on every gap. Another reader then checked all additions.
+- 336 existing lines widened or corrected, as in *handsome* → `(액수·승리의 차이가) 상당한, 두둑한`.
+
+## 2026.12.4
+
+A correction of 2026.12.3. Built from dictionary release `en-2026.12.10`.
+
+- 14 words had taken wording that belongs to another word, because related words share a line in our source files. Restored, among them *mountain* (산), *fully* (완전히), *formulate*, and *projecting*.
+- *wilderness*, *abstraction*, *necessity*, and *reduction* no longer name a set phrase that belongs to another word.
+
 ## 2026.12.3
 
 A third AI pass: one reader checked every line, a second looked at every entry for missing and repeated meanings, and a separate judge decided on each complaint. Built from dictionary release `en-2026.12.9`.

@@ -21,12 +21,12 @@ What makes it different from other free English-Korean word lists:
 | | Count |
 |---|---|
 | Headwords | 10,000 |
-| Sense lines | 39,087 |
+| Sense lines | 40,591 |
 | Phrases | 15,439 |
 | Patterns | 4,818 |
 | Links from an inflected form to its headword (`forms.tsv`) | 2,303 |
 
-Release 2026.12.3, built from dictionary release `en-2026.12.9`.
+Release 2026.12.5, built from dictionary release `en-2026.12.11`.
 
 ### What is not in it
 
