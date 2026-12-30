@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.2
+
+Built from dictionary release `en-2026.12.8`.
+
+- A targeted check of meanings that hold only in a set phrase: 193 more lines now name it, as in *amount* → `(amount to의 꼴로) ~와 다름없다`.
+
 ## 2026.12.1
 
 A second AI pass read all 10,000 entries again. Built from dictionary release `en-2026.12.7`.

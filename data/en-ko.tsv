@@ -225,7 +225,7 @@ be	12	sense	vi	9	oewn-be__2.42.01..	oewn		살아 있다
 be	12	sense	vi	10	oewn-be__2.42.13..	oewn		그대로 있다, 방해받지 않다		
 be	12	sense	aux	11		hand		~되다, ~을 당하다 (수동)		
 be	12	sense	aux	12		hand		~하고 있다 (진행)		
-be	12	sense	aux	13		hand		(격식) ~할 예정이다, ~하기로 되어 있다		
+be	12	sense	aux	13		hand		(격식, be to do의 꼴로) ~할 예정이다, ~하기로 되어 있다		
 be	12	phrase		1		hand	be up to A	A에게 달려 있다		
 be	12	phrase		2		hand	be up to A	(나쁜 일을) 꾸미다, 하려 하다		
 be	12	phrase		3		hand	be over	끝나다		
@@ -422,7 +422,7 @@ her	25	sense	pron	1		hand		그녀의
 her	25	sense	pron	2		hand		그녀를, 그녀에게		
 her	25	phrase		1		hand	Her Majesty	(여왕) 폐하		
 but	26	sense	conj	1	L1387-S1	wikidata		그러나, 하지만		
-but	26	sense	conj	2		hand		(앞의 부정을 받아) ~이 아니라		
+but	26	sense	conj	2		hand		(not A but B의 꼴로) A가 아니라 B		
 but	26	sense	adv	3	oewn-but__4.02.01..	oewn		단지, 그저		
 but	26	sense	prep	4		hand		~ 외에, ~을 빼고		
 but	26	phrase		1		hand	but for A	A가 없다면, A가 아니었다면		
@@ -493,7 +493,7 @@ all	31	sense	pron	8	L46158-S4	wikidata		(~한) 유일한 것, ~뿐
 all	31	sense	adv	9	oewn-all__4.02.00..	oewn		완전히, 전적으로		
 all	31	sense	adv	10		hand		(at all의 꼴로, 부정문·의문문에서) 전혀, 조금이라도		
 all	31	sense	adv	11		hand		(점수가) 각각, 동점으로		
-all	31	sense	n	12		hand		온 힘, 가진 모든 것	U	
+all	31	sense	n	12		hand		(one's all의 꼴로) 온 힘, 가진 모든 것	U	
 all	31	sense	adj	13	oewn-all__5.00.00.complete.00	oewn		온통 ~뿐인, ~에 온 정신을 쏟은		
 all	31	phrase		1		hand	after all	결국, 어쨌든 (~이니까)		
 all	31	phrase		2		hand	not at all	(감사에 답하여) 천만에요		
@@ -551,7 +551,7 @@ would	34	pattern		4	4	hand	would like A to do	A가 ~해 주면 좋겠다
 more	35	sense	adv	1	oewn-more__4.02.00..	oewn		더, 더욱		
 more	35	sense	adv	2	oewn-more__4.02.01..	oewn		더 많이, 더 많은 정도로		
 more	35	sense	adv	3		hand		다시, 한 번 더		
-more	35	sense	adv	4		hand		(부정문에서) 더 이상		
+more	35	sense	adv	4		hand		(no more / not any more의 꼴로) 더 이상 ~ 않다		
 more	35	sense	adj	5	oewn-more__3.00.01..	oewn		더 많은, 더한		
 more	35	sense	adj	6	oewn-more__3.00.02..	oewn		더 많은 수의		
 more	35	sense	adj	7		hand		추가의, 더		
@@ -572,7 +572,7 @@ more	35	pattern		4	8	hand	more than + number	~ 넘게, ~보다 많이
 other	36	sense	adj	1	oewn-other__3.00.00..	oewn		다른, 그 밖의		
 other	36	sense	adj	2		hand		(둘 중) 나머지 하나의, 반대쪽의		
 other	36	sense	adj	3	oewn-other__5.00.00.past.00	oewn		(the other day의 꼴로) 며칠 전의, 일전의		
-other	36	sense	pron	4		hand		나머지 하나, 다른 사람들, 다른 것들		
+other	36	sense	pron	4		hand		(the other / others의 꼴로) 나머지 하나, 다른 사람들, 다른 것들		
 other	36	sense	n	5	L4334-S2	wikidata		(철학) 타자	C	
 other	36	phrase		1		hand	each other	서로		
 other	36	phrase		2		hand	on the other hand	반면에, 다른 한편으로		
@@ -644,7 +644,7 @@ about	41	sense	adv	8	oewn-about__4.02.01..	oewn		근처에, 주변에
 about	41	sense	adv	9	oewn-about__4.02.05..	oewn		거의		
 about	41	sense	adv	10	oewn-about__4.02.02..	oewn		반대 방향으로, 뒤돌아서		
 about	41	sense	adv	11	oewn-about__4.02.03..	oewn		차례대로, 번갈아		
-about	41	sense	adj	12		hand		막 ~하려는, 곧 ~할		
+about	41	sense	adj	12		hand		(about to do의 꼴로) 막 ~하려는, 곧 ~할		
 about	41	sense	adj	13	oewn-about__5.00.00.active.01	oewn		일어나서 돌아다니는		
 about	41	phrase		1		hand	that's about it	그게 거의 전부다		
 about	41	phrase		2		hand	up and about	(병이 나아) 다시 돌아다니는		
@@ -658,7 +658,7 @@ than	42	phrase		1		hand	rather than	~보다는, ~ 대신에
 than	42	phrase		2		hand	other than	~ 외에, ~ 이외에는		
 than	42	phrase		3		hand	no sooner ... than ...	~하자마자 …하다		
 do	43	sense	aux	1		hand		(의문) ~하는가		
-do	43	sense	aux	2		hand		(부정) ~하지 않는다		
+do	43	sense	aux	2		hand		(do not / don't의 꼴로) ~하지 않는다		
 do	43	sense	aux	3		hand		(강조) 정말 ~하다		
 do	43	sense	aux	4		hand		(대동사) ~하다		
 do	43	sense	vt	5	oewn-do__2.36.01..	oewn		(행동·일을) 하다, 행하다		
@@ -909,7 +909,7 @@ only	57	sense	adv	1	oewn-only__4.02.02..	oewn		단지, 그저
 only	57	sense	adv	2	oewn-only__4.02.01..	oewn		오직, 오로지		
 only	57	sense	adv	3	oewn-only__4.02.05..	oewn		(시간 표현 앞에서) 불과, 바로		
 only	57	sense	adv	4	oewn-only__4.02.00..	oewn		(결국) ~하고 말다		
-only	57	sense	adv	5		hand		(부정어와 함께) ~뿐만 아니라		
+only	57	sense	adv	5		hand		(not only A but also B의 꼴로) A뿐만 아니라 B도		
 only	57	sense	adv	6		hand		(형용사 앞에서) 당연히, 마땅히		
 only	57	sense	adj	7	oewn-only__5.00.00.single.05	oewn		유일한, 하나뿐인		
 only	57	sense	conj	8		hand		(구어) 다만, 하지만		
@@ -1065,7 +1065,7 @@ first	70	sense	adv	5	oewn-first__4.02.00..	oewn		우선, 첫째로
 first	70	sense	adv	6	oewn-first__4.02.02..	oewn		처음으로		
 first	70	sense	adv	7	oewn-first__4.02.03..	oewn		(남보다) 먼저, 맨 먼저		
 first	70	sense	adv	8	oewn-first__4.02.01..	oewn		앞장서서, 앞쪽으로		
-first	70	sense	adv	9		hand		처음에는		
+first	70	sense	adv	9		hand		(at first의 꼴로) 처음에는		
 first	70	sense	n	10	oewn-first__1.24.00..	oewn		첫 번째 사람·것, 1등	C	
 first	70	sense	n	11	oewn-first__1.23.00..	oewn		첫째, 1일	C	
 first	70	sense	n	12		hand		처음 있는 일, 최초의 일	C	
@@ -1092,7 +1092,7 @@ should	72	sense	aux	1		hand		~해야 한다
 should	72	sense	aux	2		hand		~일 것이다		
 should	72	sense	aux	3		hand		(should have done의 꼴로) ~했어야 했는데		
 should	72	sense	aux	4		hand		(제안·요구의 내용절에서) ~하도록		
-should	72	sense	aux	5		hand		(격식) 혹시 ~한다면		
+should	72	sense	aux	5		hand		(격식, if A should do / should A do의 꼴로) 혹시 ~한다면		
 should	72	phrase		1		hand	how should I know?	(구어) 내가 어떻게 알아?		
 should	72	phrase		2		hand	I should think ...	(격식) 아마 ~일 것이다		
 should	72	phrase		3		hand	you should see A	(구어) A를 직접 봐야 해, A가 정말 굉장하다		
@@ -1286,8 +1286,8 @@ where	81	phrase		1		hand	Where was I?	어디까지 했더라?
 where	81	pattern		1	2	hand	A where ...	…하는 A		
 where	81	pattern		2	1	hand	where to do	어디에서(어디로) ~할지		
 where	81	pattern		3	4	hand	where necessary / possible	필요한 경우에 / 가능하면		
-used	82	sense	aux	1		hand		~하곤 했다, 예전에는 ~였다		
-used	82	sense	adj	2		hand		(~에) 익숙한		
+used	82	sense	aux	1		hand		(used to do의 꼴로) ~하곤 했다, 예전에는 ~였다		
+used	82	sense	adj	2		hand		(be / get used to의 꼴로) (~에) 익숙한		
 used	82	sense	adj	3	oewn-used__5.00.00.old.01	oewn		중고의, 헌		
 used	82	sense	adj	4	oewn-used__3.00.00..	oewn		사용되는, 쓰이는		
 used	82	sense	adj	5	oewn-used__5.00.02.misused.00	oewn		이용당한		
@@ -1414,7 +1414,7 @@ work	86	pattern		3	8	hand	work at / in A	A에서 근무하다
 work	86	pattern		4	12	hand	work to do	~하려고 애쓰다		
 work	86	pattern		5	11	hand	work for A	A에게 괜찮다, A에게 맞다		
 because	87	sense	conj	1	L3227-S1	wikidata		~ 때문에, ~이므로		
-because	87	sense	prep	2		hand		~ 때문에		
+because	87	sense	prep	2		hand		(because of의 꼴로) ~ 때문에		
 because	87	pattern		1	1	hand	just because ... doesn't mean ...	~라고 해서 …인 것은 아니다		
 because	87	pattern		2	1	hand	not because ... but because ...	~ 때문이 아니라 ~ 때문에		
 because	87	pattern		3	2	hand	because of A	A 때문에		
@@ -1423,7 +1423,7 @@ those	88	sense	pron	2		hand		저것들, 그것들, (~하는) 사람들
 those	88	pattern		1	2	hand	those who ...	~하는 사람들		
 those	88	pattern		2	2	hand	those of A	A의 것들 (앞의 복수 명사를 받음)		
 well	89	sense	adv	1	oewn-well__4.02.00..	oewn		잘, 훌륭하게		
-well	89	sense	adv	2		hand		또한, ~도 역시		
+well	89	sense	adv	2		hand		(as well의 꼴로) 또한, ~도 역시		
 well	89	sense	adv	3	oewn-well__4.02.11..	oewn		크게, 상당히		
 well	89	sense	adv	4	oewn-well__4.02.03..	oewn		아마, 십중팔구		
 well	89	sense	adv	5	oewn-well__4.02.05..	oewn		완전히, 철저히		
@@ -1591,7 +1591,7 @@ before	98	pattern		2	5	hand	never ... before	전에 한 번도 ~한 적이 없�
 before	98	pattern		3	7	hand	it was not long before ...	머지않아 …했다		
 before	98	pattern		4	7	hand	it will be A before ...	…하려면 A가 걸릴 것이다		
 both	99	sense	det	1		hand		둘 다의, 두 ~ 모두		
-both	99	sense	conj	2		hand		~와 ~ 둘 다, ~도 ~도		
+both	99	sense	conj	2		hand		(both A and B의 꼴로) A와 B 둘 다, A도 B도		
 both	99	sense	pron	3	L1552760-S1	wikidata		둘 다, 양쪽 모두		
 both	99	pattern		1	2	hand	both A and B	A와 B 둘 다		
 both	99	pattern		2	3	hand	both of A	A 둘 다		
@@ -2208,7 +2208,7 @@ good	124	sense	adj	20	oewn-good__5.00.00.operative.00	oewn		유효한, 효력 �
 good	124	sense	adj	21	oewn-good__5.00.00.fresh.01	oewn		상하지 않은, 신선한		
 good	124	sense	adj	22	oewn-good__5.00.00.genuine.00	oewn		진짜의, 위조가 아닌		
 good	124	sense	adj	23		hand		(구어) 괜찮은, 더 필요 없는		
-good	124	sense	adj	24		hand		족히 되는, 꼬박		
+good	124	sense	adj	24		hand		(a good A의 꼴로) 족히 A는 되는, 꼬박 A		
 good	124	sense	n	25	oewn-good__1.07.00..	oewn		이익, 득	U	
 good	124	sense	n	26	oewn-good__1.07.01..	oewn		선, 선량함	U	
 good	124	sense	n	27	oewn-good__1.07.02..	oewn		좋은 것, 이로운 것	U	
@@ -2383,7 +2383,7 @@ found	131	sense	adj	5	oewn-found__3.00.00..	oewn		발견된, 찾아낸
 found	131	phrase		1		hand	nowhere to be found	어디에서도 찾을 수 없는		
 found	131	pattern		1	3	hand	be founded on / upon A	A에 근거하다, A에 기초하다		
 without	132	sense	prep	1	L5211-S1	wikidata		~ 없이		
-without	132	sense	prep	2		hand		~하지 않고		
+without	132	sense	prep	2		hand		(without doing의 꼴로) ~하지 않고		
 without	132	phrase		1		hand	it goes without saying that ...	…은 말할 것도 없다		
 without	132	phrase		2		hand	without fail	반드시, 어김없이		
 without	132	phrase		3		hand	without (a) doubt	의심할 여지 없이, 틀림없이		
@@ -2508,13 +2508,13 @@ take	135	pattern		2	11	hand	it takes A to do	~하려면 A가 필요하다
 take	135	pattern		3	16	hand	take A as B	A를 B로 여기다		
 take	135	pattern		4	45	hand	A's take on B	B에 대한 A의 견해		
 need	136	sense	vt	1	oewn-need__2.34.01..	oewn		~이 필요하다		
-need	136	sense	vt	2		hand		~해야 한다, ~할 필요가 있다		
+need	136	sense	vt	2		hand		(need to do의 꼴로) ~해야 한다, ~할 필요가 있다		
 need	136	sense	vt	3	oewn-need__2.42.00..	oewn		(사물이) ~을 요하다, ~을 필요로 하다		
 need	136	sense	n	4	oewn-need__1.26.00..	oewn		필요, 필요성	CU	
 need	136	sense	n	5	oewn-need__1.17.00..	oewn		필요한 것, 요구 사항	C	
 need	136	sense	n	6	oewn-need__1.26.01..	oewn		궁핍, 곤궁	U	
 need	136	sense	n	7	oewn-need__1.03.00..	oewn		욕구, 동기	C	
-need	136	sense	aux	8		hand		(부정문) ~할 필요가 없다		
+need	136	sense	aux	8		hand		(need not의 꼴로) ~할 필요가 없다		
 need	136	phrase		1		hand	in need	어려움에 처한, 궁핍한		
 need	136	phrase		2		hand	in need of A	A가 필요한		
 need	136	phrase		3		hand	if need be	필요하다면		
@@ -2899,7 +2899,7 @@ off	152	phrase		2		hand	badly off	형편이 어려운, 가난한
 off	152	phrase		3		hand	on and off / off and on	이따금, 하다 말다		
 off	152	pattern		1	1	hand	be off (to A)	(A로) 떠나다, 가다		
 off	152	pattern		2	5	hand	A off (B)	(B에서) A 할인		
-based	153	sense	adj	1		hand		~에 근거한, ~을 바탕으로 한		
+based	153	sense	adj	1		hand		(based on의 꼴로) ~에 근거한, ~을 바탕으로 한		
 based	153	sense	adj	2	oewn-based__5.00.00.settled.01	oewn		본거지를 둔		
 based	153	sense	adj	3	oewn-based__5.00.00.supported.00	oewn		기초가 있는, 받쳐진		
 based	153	sense	adj	4		hand		(인터넷 속어) 소신 있는, 멋진		
@@ -3113,7 +3113,7 @@ around	162	sense	adv	12	oewn-around__4.02.06..	oewn		빙글빙글, 맴돌아
 around	162	sense	adv	13	oewn-around__4.02.08..	oewn		(어떤 곳에) 들러서		
 around	162	sense	adv	14	oewn-around__4.02.02..	oewn		내내, 줄곧		
 around	162	sense	adv	15	oewn-around__4.02.00..	oewn		둘레로, 둘레가		
-around	162	sense	adv	16		hand		빈둥빈둥, 하릴없이		
+around	162	sense	adv	16		hand		(sit / hang / lie around의 꼴로) 빈둥빈둥, 하릴없이		
 around	162	sense	adj	17		hand		(가까이에) 있는, 존재하는		
 around	162	phrase		1		hand	the other way around	반대로, 거꾸로		
 around	162	phrase		2		hand	around the clock	24시간 내내, 밤낮없이		
@@ -3388,7 +3388,7 @@ come	173	sense	vi	2	oewn-come__2.38.04..	oewn		도착하다, 이르다
 come	173	sense	vi	3	oewn-come__2.30.01..	oewn		(때가) 오다		
 come	173	sense	vi	4	oewn-come__2.42.09..	oewn		~출신이다		
 come	173	sense	vi	5	oewn-come__2.42.04..	oewn		(~에서) 나오다, 비롯되다		
-come	173	sense	vi	6		hand		(차츰) ~하게 되다		
+come	173	sense	vi	6		hand		(come to do의 꼴로) (차츰) ~하게 되다		
 come	173	sense	vi	7	oewn-come__2.30.03..	oewn		(상태에) 이르다, 들어서다		
 come	173	sense	vi	8	oewn-come__2.42.15..	oewn		(어떤) 집안 출신이다, 혈통이다		
 come	173	sense	vi	9	oewn-come__2.30.02..	oewn		(상품이) 나오다, 판매되다		
@@ -3834,7 +3834,7 @@ value	196	phrase		8		hand	value-added tax	부가가치세
 value	196	pattern		1	1	hand	be of (great) value (to A)	(A에게) (매우) 가치가 있다		
 value	196	pattern		2	9	hand	value A at B	A의 값을 B로 평가하다		
 person	197	sense	n	1	oewn-person__1.03.00..	oewn		사람, 개인	C	
-person	197	sense	n	2		hand		~을 좋아하는 사람, ~형 인간	C	
+person	197	sense	n	2		hand		(a cat person처럼 A person의 꼴로) ~을 좋아하는 사람, ~형 인간	C	
 person	197	sense	n	3	oewn-person__1.10.00..	oewn		(문법) 인칭	C	
 person	197	sense	n	4	oewn-person__1.08.00..	oewn		(격식) 몸, 신체	C	
 person	197	phrase		1		hand	in person	직접, 몸소		
@@ -5119,7 +5119,7 @@ face	268	pattern		1	16	hand	be faced with A	A에 직면하다, A에 부딪히다
 face	268	pattern		2	16	hand	face (the fact) that ...	~라는 사실을 받아들이다		
 face	268	pattern		3	16	hand	can't face doing	~할 엄두가 나지 않다		
 face	268	pattern		4	20	hand	face A with B	A에게 B를 들이대다		
-either	269	sense	conj	1		hand		~이든 ~이든 (둘 중 하나)		
+either	269	sense	conj	1		hand		(either A or B의 꼴로) A이든 B이든 (둘 중 하나)		
 either	269	sense	det	2	L4019-S1	wikidata		둘 중 어느 쪽의		
 either	269	sense	det	3		hand		양쪽의, 양쪽 각각의		
 either	269	sense	pron	4	L1552920-S1	wikidata		둘 중 어느 쪽, 둘 중 하나		
@@ -5930,7 +5930,7 @@ field	323	pattern		1	2	hand	in the field of A	A 분야에서
 done	324	sense	adj	1	oewn-done__5.00.00.finished.01	oewn		끝난, 다 된		
 done	324	sense	adj	2	oewn-done__5.00.00.cooked.00	oewn		(음식이) 다 익은		
 done	324	sense	adj	3		hand		(구어) 질린, 손 뗀, 지긋지긋한		
-done	324	sense	adj	4		hand		(구어) 끝장난, 망한		
+done	324	sense	adj	4		hand		(구어, done for의 꼴로) 끝장난, 망한		
 done	324	sense	interj	5		hand		좋아, 그렇게 하지		
 done	324	phrase		1		hand	well done	잘했어		
 done	324	phrase		2		hand	well done	(고기가) 완전히 익힌		
@@ -5943,7 +5943,7 @@ done	324	phrase		8		hand	been there, done that	(구어) 다 해 봤어, 뻔하�
 done	324	pattern		1	1	hand	be done doing	~하는 것을 끝내다, 다 ~하다		
 done	324	pattern		2	3	hand	be done with A	A와는 끝이다, A에 질리다		
 whole	325	sense	adj	1	oewn-whole__3.00.00..	oewn		전체의, 온, 모든		
-whole	325	sense	adj	2		hand		(강조) 완전히 ~한, 엄청난		
+whole	325	sense	adj	2		hand		(강조, a whole new A / a whole lot의 꼴로) 완전히 ~한, 엄청난		
 whole	325	sense	adj	3	oewn-whole__5.00.00.uninjured.00	oewn		다치지 않은, 손상되지 않은		
 whole	325	sense	adj	4	oewn-whole__5.00.00.healthy.00	oewn		건강한, 멀쩡한		
 whole	325	sense	adj	5		hand		(식품이) 통째의, 아무것도 빼지 않은		
@@ -6108,7 +6108,7 @@ amount	335	sense	n	1	oewn-amount__1.07.00..	oewn		양, 분량	C
 amount	335	sense	n	2	oewn-amount__1.21.00..	oewn		금액, 액수	C	
 amount	335	sense	n	3	oewn-amount__1.09.00..	oewn		합계, 총계	C	
 amount	335	sense	vi	4	oewn-amount__2.42.01..	oewn		합계가 ~이 되다		
-amount	335	sense	vi	5		hand		~와 다름없다, ~에 해당하다		
+amount	335	sense	vi	5		hand		(amount to의 꼴로) ~와 다름없다, ~에 해당하다		
 amount	335	phrase		1		hand	not amount to much	별것 아니다, 대단치 않다		
 amount	335	pattern		1	4	hand	amount to A	합계가 A에 이르다		
 amount	335	pattern		2	5	hand	amount to A / doing	A나 마찬가지이다, ~하는 것과 같다		
@@ -6317,7 +6317,7 @@ higher	352	sense	adj	4	oewn-higher__5.00.02.high.02	oewn		고급의, 고등한
 higher	352	phrase		1		hand	a higher power	신, 초월적인 존재		
 sense	353	sense	n	1	oewn-sense__1.09.05..	oewn		느낌, ~감, 의식	CU	
 sense	353	sense	n	2	oewn-sense__1.10.00..	oewn		뜻, 의미	C	
-sense	353	sense	n	3		hand		이치, 말이 됨, 이해가 됨	U	
+sense	353	sense	n	3		hand		(make sense의 꼴로) 말이 되다, 이해가 되다	U	
 sense	353	sense	n	4	oewn-sense__1.09.02..	oewn		(시각·청각 등의) 감각	C	
 sense	353	sense	n	5	oewn-sense__1.09.04..	oewn		상식, 분별력	U	
 sense	353	sense	n	6	oewn-sense__1.09.06..	oewn		(타고난) 감각, 안목	C	
@@ -6570,7 +6570,7 @@ working	373	sense	n	8		hand		(복수) 작동 방식, 내부 구조	C
 working	373	phrase		1		hand	working class	노동자 계급		
 working	373	phrase		2		hand	in working order	정상적으로 작동하는		
 working	373	phrase		3		hand	working conditions	근로 조건		
-let	374	sense	vt	1		hand		(권유) ~하자		
+let	374	sense	vt	1		hand		(let's / let us do의 꼴로) ~하자		
 let	374	sense	vt	2	oewn-let__2.32.02..	oewn		~하게 해 주다, 허락하다		
 let	374	sense	vt	3	oewn-let__2.41.00..	oewn		(일이) ~하게 두다, 내버려 두다		
 let	374	sense	vt	4	oewn-let__2.30.00..	oewn		그대로 두다		
@@ -6833,7 +6833,7 @@ clear	387	sense	vt	29	oewn-clear__2.41.00..	oewn		통관 처리하다
 clear	387	sense	vt	30	oewn-clear__2.40.12..	oewn		(죄·마음을) 정화하다, 씻어 주다		
 clear	387	sense	vt	31	oewn-clear__2.32.09..	oewn		(빚을) 갚다, 청산하다		
 clear	387	sense	vt	32	oewn-clear__2.30.08..	oewn		(목을) 가다듬다		
-clear	387	sense	vt	33		hand		(의문·오해를) 풀다, 해결하다		
+clear	387	sense	vt	33		hand		(clear up의 꼴로) (의문·오해를) 풀다, 해결하다		
 clear	387	sense	vt	34		hand		(게임의 판을) 깨다, 통과하다		
 clear	387	sense	vt	35		hand		(공을) 걷어내다		
 clear	387	sense	vi	36	oewn-clear__2.43.00..	oewn		개다, 맑아지다		
@@ -7167,8 +7167,8 @@ account	412	sense	n	8	oewn-account__1.16.00..	oewn		이유, 까닭, ~ 때문	U
 account	412	sense	n	9	oewn-account__1.07.01..	oewn		(격식) 중요성, 가치	U	
 account	412	sense	n	10	oewn-account__1.10.02..	oewn		청구서, 계산서	C	
 account	412	sense	n	11	oewn-account__1.07.00..	oewn		이익, 이득	U	
-account	412	sense	vi	12		hand		(비율·양을) 차지하다		
-account	412	sense	vi	13		hand		(~의) 원인이 되다, 이유가 되다		
+account	412	sense	vi	12		hand		(account for의 꼴로) (비율·양을) 차지하다		
+account	412	sense	vi	13		hand		(account for A의 꼴로) A의 원인이 되다, A의 이유가 되다		
 account	412	sense	vi	14	oewn-account__2.40.00..	oewn		기록하다, 셈하다		
 account	412	sense	vi	15	oewn-account__2.32.02..	oewn		설명하다, 말로 나타내다		
 account	412	phrase		1		hand	take A into account	A를 고려하다, A를 감안하다		
@@ -7563,7 +7563,7 @@ date	437	sense	vt	7	oewn-date__2.41.01..	oewn		~와 정기적으로 사귀다
 date	437	sense	vt	8	oewn-date__2.31.00..	oewn		날짜를 매기다, 연대를 추정하다		
 date	437	sense	vt	9	oewn-date__2.31.02..	oewn		날짜를 적다, 날짜를 찍다		
 date	437	sense	vi	10	oewn-date__2.41.00..	oewn		데이트하다, 만나다		
-date	437	sense	vi	11		hand		(~로) 거슬러 올라가다, ~부터 있다		
+date	437	sense	vi	11		hand		(date from / date back to의 꼴로) (~로) 거슬러 올라가다, ~부터 있다		
 date	437	sense	vi	12	oewn-date__2.41.01..	oewn		꾸준히 교제하다, 사귀다		
 date	437	sense	vi	13		hand		구식이 되다, 낡아 보이다		
 date	437	phrase		1		hand	date back to A	A까지 거슬러 올라가다		
@@ -7728,9 +7728,9 @@ reason	445	pattern		5	6	hand	reason with A	A를 (이치로) 설득하다
 believe	446	sense	vt	1	oewn-believe__2.31.00..	oewn		~을 믿다, ~이 사실이라고 여기다		
 believe	446	sense	vt	2	oewn-believe__2.31.04..	oewn		~라고 여기다, 생각하다		
 believe	446	sense	vt	3	oewn-believe__2.31.02..	oewn		(남의 말을) 믿다		
-believe	446	sense	vi	4		hand		~의 존재를 믿다, ~이 옳다고 믿다		
+believe	446	sense	vi	4		hand		(believe in의 꼴로) ~의 존재를 믿다, ~이 옳다고 믿다		
 believe	446	sense	vi	5	oewn-believe__2.31.01..	oewn		신앙을 갖다		
-believe	446	sense	vi	6		hand		(사람의 능력을) 믿다, 신뢰하다		
+believe	446	sense	vi	6		hand		(believe in의 꼴로) (사람의 능력을) 믿다, 신뢰하다		
 believe	446	phrase		1		hand	believe it or not	믿기 어렵겠지만, 믿거나 말거나		
 believe	446	phrase		2		hand	believe me	정말이야, 내 말 믿어		
 believe	446	phrase		3		hand	can't believe one's eyes	자기 눈을 의심하다		
@@ -7816,7 +7816,7 @@ close	449	sense	vi	33	oewn-close__2.41.15..	oewn		(적과) 근접전을 벌이�
 close	449	sense	vi	34	oewn-close__2.30.08..	oewn		(야구) 마무리 투수로 경기를 끝내다		
 close	449	sense	adv	35	oewn-close__4.02.01..	oewn		가까이, 근처에		
 close	449	sense	adv	36	oewn-close__4.02.02..	oewn		바짝, 면밀히		
-close	449	sense	adv	37		hand		(수량이) 거의, 약		
+close	449	sense	adv	37		hand		(close to의 꼴로) (수량이) 거의, 약		
 close	449	sense	n	38	oewn-close__1.28.00..	oewn		끝, 종료	C	
 close	449	sense	n	39	oewn-close__1.10.00..	oewn		맺음말, 끝 부분	C	
 close	449	sense	n	40	oewn-close__1.04.00..	oewn		(공연의) 마지막 부분, 피날레	C	
@@ -10523,7 +10523,7 @@ share	639	sense	vt	4		hand		(소셜 미디어에) 공유하다, 올리다
 share	639	sense	vt	5	oewn-share__2.40.02..	oewn		(물건·공간을) 함께 쓰다, 같이 쓰다		
 share	639	sense	vt	6	oewn-share__2.40.00..	oewn		나누어 주다, 분배하다		
 share	639	sense	vi	7	oewn-share__2.40.02..	oewn		함께 쓰다, 나누어 쓰다		
-share	639	sense	vi	8		hand		~에 함께하다, ~을 함께 누리다		
+share	639	sense	vi	8		hand		(share in의 꼴로) ~에 함께하다, ~을 함께 누리다		
 share	639	sense	n	9	oewn-share__1.21.00..	oewn		몫, 지분	C	
 share	639	sense	n	10	oewn-share__1.21.01..	oewn		주식, 주(株)	C	
 share	639	sense	n	11		hand		(전체에서 차지하는) 비율, 점유율	CU	
@@ -10580,7 +10580,7 @@ rest	643	sense	vi	11	oewn-rest__2.30.00..	oewn		그대로 있다, 계속 ~한 �
 rest	643	sense	vi	12	oewn-rest__2.29.00..	oewn		편히 쉬고 있다, 안정하다		
 rest	643	sense	vi	13	oewn-rest__2.42.12..	oewn		깃들다, 내재하다		
 rest	643	sense	vi	14	oewn-rest__2.35.01..	oewn		(나뭇가지 등에) 앉다		
-rest	643	sense	vi	15		hand		~에 기대다, ~에 근거하다		
+rest	643	sense	vi	15		hand		(rest on의 꼴로) ~에 기대다, ~에 근거하다		
 rest	643	sense	vi	16		hand		(시선이) 머물다, 멈추다		
 rest	643	sense	vt	17	oewn-rest__2.35.04..	oewn		~을 얹다, ~을 기대어 놓다		
 rest	643	sense	vt	18	oewn-rest__2.32.01..	oewn		쉬게 하다		
@@ -10756,7 +10756,7 @@ staff	656	sense	vt	8	oewn-staff__2.33.00..	oewn		직원을 배치하다
 staff	656	sense	vt	9	oewn-staff__2.33.01..	oewn		(어떤 곳에서) 근무하다		
 staff	656	phrase		1		hand	chief of staff	비서실장, 참모총장		
 staff	656	pattern		1	1	hand	on the staff (of A)	(A의) 직원인, 직원으로 있는		
-led	657	sense	adj	1		hand		~이 주도하는, ~ 주도의		
+led	657	sense	adj	1		hand		(A-led의 꼴로) ~이 주도하는, ~ 주도의		
 led	657	phrase		1		hand	one thing led to another	어쩌다 보니 일이 그렇게 되었다		
 wife	658	sense	n	1	oewn-wife__1.18.00..	oewn		아내	C	
 wife	658	phrase		1		hand	husband and wife	부부		
@@ -11730,7 +11730,7 @@ contact	727	pattern		2	1	hand	make contact with A	A와 연락이 닿다, 연락�
 contact	727	pattern		3	1	hand	lose contact with A	A와 연락이 끊기다		
 contact	727	pattern		4	2	hand	come into contact with A	A와 접촉하다, A에 닿다		
 contact	727	pattern		5	10	hand	contact A at / on B	B로 A에게 연락하다		
-compared	728	sense	adj	1		hand		~에 비해, ~와 비교하여		
+compared	728	sense	adj	1		hand		(compared to / with의 꼴로) ~에 비해, ~와 비교하여		
 compared	728	sense	adj	2	L1602707-S1	wikidata		비교된, 견주어진		
 compared	728	pattern		1	1	hand	(as) compared to / with A	A와 비교하여, A에 비해		
 modern	729	sense	adj	1	oewn-modern__3.00.00..	oewn		현대의, 근대의		
@@ -12001,7 +12001,7 @@ active	742	phrase		4		hand	active volcano	활화산
 active	742	pattern		1	2	hand	be active in A	A에서 적극적으로 활동하다		
 placed	743	sense	adj	1	oewn-placed__5.00.00.settled.01	oewn		위치한, 놓인		
 placed	743	sense	adj	2	oewn-placed__5.00.00.arranged.00	oewn		배치된, 정렬된		
-placed	743	sense	adj	3		hand		(~하기에) 유리한 위치에 있는		
+placed	743	sense	adj	3		hand		(well placed의 꼴로) (~하기에) 유리한 위치에 있는		
 placed	743	pattern		1	3	hand	(well) placed to do	~하기에 유리한 위치에 있는		
 initial	744	sense	adj	1	oewn-initial__5.00.00.first.00	oewn		처음의, 초기의		
 initial	744	sense	n	2	oewn-initial__1.10.00..	oewn		머리글자, 이니셜	C	
@@ -12137,7 +12137,7 @@ forward	760	sense	adv	1	oewn-forward__4.02.00..	oewn		앞으로, 앞쪽으로
 forward	760	sense	adv	2	oewn-forward__4.02.02..	oewn		(시간상) 앞으로, 미래로		
 forward	760	sense	adv	3	oewn-forward__4.02.03..	oewn		(일·진행이) 진척되어, 앞으로		
 forward	760	sense	adv	4	oewn-forward__4.02.04..	oewn		뱃머리 쪽으로, 앞쪽으로		
-forward	760	sense	adv	5		hand		(시간을) 앞당겨		
+forward	760	sense	adv	5		hand		(bring / move A forward의 꼴로) (시간을) 앞당겨		
 forward	760	sense	adj	6	oewn-forward__3.00.01..	oewn		앞쪽의, 전방의		
 forward	760	sense	adj	7	oewn-forward__5.00.00.progressive.01	oewn		전진하는, 진보하는		
 forward	760	sense	adj	8	oewn-forward__3.00.02..	oewn		주제넘은, 뻔뻔한		
@@ -12979,7 +12979,7 @@ actual	825	sense	adj	4		hand		바로 그, 정확히 그
 actual	825	phrase		1		hand	in actual fact	사실은, 실제로는		
 identified	826	sense	adj	1		hand		확인된, 파악된		
 identified	826	sense	adj	2	oewn-identified__5.00.00.known.00	oewn		신원이 확인된		
-identified	826	sense	adj	3		hand		~와 동일시되는, ~와 밀접하게 연관된		
+identified	826	sense	adj	3		hand		(identified with의 꼴로) ~와 동일시되는, ~와 밀접하게 연관된		
 charge	827	sense	n	1	oewn-charge__1.21.02..	oewn		요금, 대금	CU	
 charge	827	sense	n	2	oewn-charge__1.10.00..	oewn		기소 혐의, 죄목	C	
 charge	827	sense	n	3	oewn-charge__1.04.00..	oewn		책임, 관리, 담당	U	
@@ -15087,7 +15087,7 @@ running	1014	sense	n	2	oewn-running__1.04.02..	oewn		운영, 관리	U
 running	1014	sense	n	3	oewn-running__1.26.00..	oewn		가동, 작동 상태	U	
 running	1014	sense	n	4	oewn-running__1.04.00..	oewn		(육상) 달리기 경기	U	
 running	1014	sense	n	5	oewn-running__1.04.03..	oewn		(미식축구) 러닝 플레이	U	
-running	1014	sense	n	6		hand		(경쟁에서의) 승산, 가망	U	
+running	1014	sense	n	6		hand		(in / out of the running의 꼴로) 승산이 있는 / 없는	U	
 running	1014	sense	adj	7	oewn-running__3.00.02..	oewn		흐르는, 졸졸 흐르는		
 running	1014	sense	adj	8	oewn-running__5.00.00.functioning.00	oewn		작동하는, 가동 중인		
 running	1014	sense	adj	9	oewn-running__5.00.00.continual.00	oewn		끊임없이 이어지는		
@@ -15451,7 +15451,7 @@ bill	1045	pattern		2	12	hand	bill A as B	A를 B라고 선전하다, 내세우다
 reality	1046	sense	n	1	oewn-reality__1.26.02..	oewn		현실, 엄연한 사실	CU	
 reality	1046	sense	n	2	oewn-reality__1.09.00..	oewn		(개인이 느끼는) 현실, 체험 세계	U	
 reality	1046	sense	n	3	oewn-reality__1.26.01..	oewn		현실성, 실재	U	
-reality	1046	sense	n	4		hand		(방송) 리얼리티 프로그램	U	
+reality	1046	sense	n	4		hand		(reality TV / show의 꼴로) (방송) 리얼리티 프로그램	U	
 reality	1046	phrase		1		hand	in reality	실제로는, 사실은		
 reality	1046	phrase		2		hand	become a reality	현실이 되다, 실현되다		
 reality	1046	phrase		3		hand	reality check	현실 점검, 현실 직시		
@@ -15660,7 +15660,7 @@ sort	1067	sense	adv	5		hand		(구어, sort of의 꼴로) 좀, 약간, 어느 정
 sort	1067	sense	vt	6	oewn-sort__2.31.00..	oewn		분류하다, 가려내다		
 sort	1067	sense	vt	7		hand		(순서대로) 정렬하다, 배열하다		
 sort	1067	sense	vt	8	oewn-sort__2.41.00..	oewn		선별하다, 골라내다		
-sort	1067	sense	vt	9		hand		~을 해결하다, ~을 정리하다		
+sort	1067	sense	vt	9		hand		(주로 sort out의 꼴로) ~을 해결하다, ~을 정리하다		
 sort	1067	phrase		1		hand	sort A out	A를 해결하다, 정리하다		
 sort	1067	phrase		2		hand	sort of	(구어) 좀, 어느 정도		
 sort	1067	phrase		3		hand	all sorts of A	온갖 A, 여러 가지 A		
@@ -15914,7 +15914,7 @@ identify	1094	sense	vt	2	oewn-identify__2.32.00..	oewn		~의 신원·이름을 �
 identify	1094	sense	vt	3	oewn-identify__2.31.03..	oewn		~을 ~와 결부시키다		
 identify	1094	sense	vt	4	oewn-identify__2.31.02..	oewn		~을 ~과 같다고 여기다		
 identify	1094	sense	vt	5	oewn-identify__2.31.01..	oewn		(생물) (종을) 감별하다, 분류하다		
-identify	1094	sense	vi	6		hand		(자신을) ~라고 여기다, ~임을 자처하다		
+identify	1094	sense	vi	6		hand		(identify as의 꼴로) (자신을) ~라고 여기다, ~임을 자처하다		
 identify	1094	sense	vi	7	oewn-identify__2.31.04..	oewn		공감하다, 동일시하다		
 identify	1094	pattern		1	1	hand	identify A as B	A가 B임을 밝히다, A를 B로 확인하다		
 identify	1094	pattern		2	3	hand	identify A with B	A를 B와 결부시키다		
@@ -16595,7 +16595,7 @@ aware	1146	sense	adj	2	oewn-aware__3.00.04..	oewn		염두에 둔, 신경 쓰는
 aware	1146	phrase		1		hand	as far as I'm aware	내가 알기로는, 내가 아는 한		
 aware	1146	pattern		1	1	hand	aware of A	A를 알고 있는, A를 의식하는		
 aware	1146	pattern		2	1	hand	aware that ...	…라는 것을 알고 있는		
-neither	1147	sense	conj	1		hand		~도 ~도 아닌		
+neither	1147	sense	conj	1		hand		(neither A nor B의 꼴로) A도 B도 아닌		
 neither	1147	sense	det	2	L4020-S1	wikidata		둘 중 어느 것도 아닌		
 neither	1147	sense	adv	3	L1552761-S1	wikidata		~도 또한 ~않다		
 neither	1147	sense	pron	4		hand		둘 다 아님, 어느 쪽도		
@@ -16667,7 +16667,7 @@ joint	1155	sense	n	4	oewn-joint__1.08.00..	oewn		관절	C
 joint	1155	sense	n	5	oewn-joint__1.06.01..	oewn		이음매, 접합 부분	C	
 joint	1155	sense	n	6	oewn-joint__1.06.02..	oewn		(구어) 가게, 술집, 업소	C	
 joint	1155	sense	n	7	oewn-joint__1.13.00..	oewn		구이용 고기 덩어리	C	
-joint	1155	sense	n	8		hand		(속어) 교도소, 감방	C	
+joint	1155	sense	n	8		hand		(속어, the joint의 꼴로) 교도소, 감방	C	
 joint	1155	sense	vt	9	oewn-joint__2.35.00..	oewn		이음매로 고정하다		
 joint	1155	sense	vt	10	oewn-joint__2.40.00..	oewn		이음매로 잇다		
 joint	1155	sense	vt	11	oewn-joint__2.35.01..	oewn		(고기를) 관절 부위에서 발라내다		
@@ -16829,7 +16829,7 @@ agent	1171	phrase		2		hand	real estate agent	부동산 중개인
 agent	1171	phrase		3		hand	double agent	이중 첩자		
 agent	1171	phrase		4		hand	free agent	자유 계약 선수		
 onto	1172	sense	prep	1	L4331-S1	wikidata		~ 위로, ~(쪽)으로		
-onto	1172	sense	prep	2		hand		(구어) ~의 속셈을 알아채다, ~을 눈치채다		
+onto	1172	sense	prep	2		hand		(구어, be onto A의 꼴로) ~의 속셈을 알아채다, ~을 눈치채다		
 onto	1172	sense	prep	3		hand		(문·창이) ~쪽으로 (나 있는)		
 onto	1172	phrase		1		hand	be onto something	중요한 것을 알아내다, 실마리를 잡다		
 attack	1173	sense	n	1	oewn-attack__1.04.00..	oewn		공격, 습격	C	
@@ -17330,7 +17330,7 @@ animal	1223	phrase		4		hand	a different animal	(구어) 전혀 다른 것
 animal	1223	phrase		5		hand	political animal	정치에 관심이 많은 사람		
 advantage	1224	sense	n	1	oewn-advantage__1.07.01..	oewn		이점, 장점, 이익	CU	
 advantage	1224	sense	n	2	oewn-advantage__1.07.00..	oewn		우위, 유리함	CU	
-advantage	1224	sense	n	3		hand		(기회의) 활용, (약점을) 이용함	U	
+advantage	1224	sense	n	3		hand		(take advantage of의 꼴로) (기회를) 활용하다, (약점을) 이용하다	U	
 advantage	1224	sense	n	4	oewn-advantage__1.23.00..	oewn		(테니스) 어드밴티지	U	
 advantage	1224	sense	vt	5	oewn-advantage__2.41.00..	oewn		이익을 주다, 유리하게 하다		
 advantage	1224	phrase		1		hand	take advantage of A	A를 이용하다, 활용하다		
@@ -17514,7 +17514,7 @@ union	1239	phrase		1		hand	credit union	신용 협동조합
 union	1239	phrase		2		hand	civil union	시민 결합, 결혼에 준하는 법적 결합		
 union	1239	phrase		3		hand	customs union	관세 동맹		
 union	1239	phrase		4		hand	Union Jack	영국 국기		
-accordance	1240	sense	n	1		hand		(성구) ~에 따라, ~에 맞게	U	
+accordance	1240	sense	n	1		hand		(in accordance with의 꼴로) ~에 따라, ~에 맞게	U	
 accordance	1240	sense	n	2	oewn-accordance__1.10.00..	oewn		일치, 합치	U	
 accordance	1240	sense	n	3	oewn-accordance__1.04.00..	oewn		(권리의) 부여, 허여	U	
 accordance	1240	phrase		1		hand	in accordance with A	A에 따라, A에 맞게		
@@ -18763,7 +18763,7 @@ solid	1360	sense	adj	17		hand		(시간이) 꼬박, 쉼 없이 이어진
 solid	1360	sense	n	18	oewn-solid__1.27.04..	oewn		고체	C	
 solid	1360	sense	n	19	oewn-solid__1.26.00..	oewn		고체 상태	C	
 solid	1360	sense	n	20	oewn-solid__1.25.00..	oewn		입체, 입체 물체	C	
-solid	1360	sense	n	21		hand		(속어) 부탁, 호의	C	
+solid	1360	sense	n	21		hand		(속어, do A a solid의 꼴로) A의 부탁을 들어주다, A에게 호의를 베풀다	C	
 solid	1360	sense	n	22		hand		(복수) 고형식, 고체 음식	C	
 solid	1360	phrase		1		hand	on solid ground	확실한 근거가 있는, 자신 있는		
 solid	1360	phrase		2		hand	be booked solid	예약이 꽉 차 있다		
@@ -19140,7 +19140,7 @@ vision	1405	phrase		2		hand	tunnel vision	시야 협착, 편협한 시각
 vision	1405	phrase		3		hand	peripheral vision	주변 시야		
 vision	1405	phrase		4		hand	night vision	야간 시력, 야간 투시		
 relating	1406	sense	n	1	L1452415-S2	wikidata		이야기함, 진술	C	
-relating	1406	sense	adj	2		hand		~에 관한, ~와 관련된		
+relating	1406	sense	adj	2		hand		(relating to의 꼴로) ~에 관한, ~와 관련된		
 impossible	1407	sense	adj	1	oewn-impossible__3.00.00..	oewn		불가능한		
 impossible	1407	sense	adj	2	oewn-impossible__5.00.00.unthinkable.00	oewn		전혀 있을 수 없는, 터무니없는		
 impossible	1407	sense	adj	3	oewn-impossible__5.00.00.intolerable.00	oewn		(구어) (사람이) 감당이 안 되는, 못 말리는		
@@ -19501,7 +19501,7 @@ brief	1444	sense	n	8		hand		(뉴스) 단신, 간추린 소식	C
 brief	1444	sense	vt	9	oewn-brief__2.32.00..	oewn		(정보를) 미리 알려 주다, 브리핑하다		
 brief	1444	phrase		1		hand	in brief	간단히 말해, 요컨대		
 brief	1444	pattern		1	9	hand	brief A on / about B	A에게 B에 대해 브리핑하다		
-granted	1445	sense	adj	1		hand		당연하게 여겨지는, 당연시되는		
+granted	1445	sense	adj	1		hand		(take A for granted의 꼴로) A를 당연하게 여기다		
 granted	1445	sense	adj	2	oewn-granted__5.00.00.acknowledged.00	oewn		가정한, 주어진		
 granted	1445	sense	adv	3		hand		(문두에서) 물론, 인정하건대		
 granted	1445	phrase		1		hand	take A for granted	A를 당연하게 여기다		
@@ -19723,7 +19723,7 @@ labour	1468	phrase		6		hand	labour the point	같은 말을 지루하게 되풀�
 labour	1468	phrase		7		hand	labour under the illusion that ...	~라고 착각하고 있다		
 master	1469	sense	n	1	oewn-master__1.18.04..	oewn		주인, 지배자	C	
 master	1469	sense	n	2	oewn-master__1.18.00..	oewn		명인, 거장	C	
-master	1469	sense	n	3		hand		석사 학위, 석사 과정	C	
+master	1469	sense	n	3		hand		(master's의 꼴로) 석사 학위, 석사 과정	C	
 master	1469	sense	n	4	oewn-master__1.18.02..	oewn		(도제를 가르치는) 스승	C	
 master	1469	sense	n	5	oewn-master__1.18.05..	oewn		석사 학위 소지자	C	
 master	1469	sense	n	6	oewn-master__1.06.00..	oewn		원판, 원본	C	
@@ -20177,7 +20177,7 @@ shot	1509	sense	n	14	oewn-shot__1.09.00..	oewn		어림짐작, 추측	C
 shot	1509	sense	n	15	oewn-shot__1.06.03..	oewn		(육상) 포환	C	
 shot	1509	sense	n	16	oewn-shot__1.06.02..	oewn		폭약, 발파용 화약	C	
 shot	1509	sense	n	17	oewn-shot__1.04.07..	oewn		(로켓·우주선) 발사	C	
-shot	1509	sense	n	18		hand		(구어) 거물, 실력자	C	
+shot	1509	sense	n	18		hand		(구어, big shot의 꼴로) 거물, 실력자	C	
 shot	1509	sense	n	19		hand		(에스프레소) 샷	C	
 shot	1509	sense	adj	20		hand		(구어) 망가진, 녹초가 된		
 shot	1509	sense	adj	21	oewn-shot__5.00.00.colorful.00	oewn		빛에 따라 색이 변하는		
@@ -20338,7 +20338,7 @@ delivery	1525	phrase		2		hand	take delivery of A	A를 인도받다, A를 넘겨�
 delivery	1525	phrase		3		hand	special delivery	속달, 빠른우편		
 delivery	1525	phrase		4		hand	delivery room	분만실		
 tend	1526	sense	vi	1	oewn-tend__2.42.01..	oewn		~하는 경향이 있다		
-tend	1526	sense	vi	2		hand		~을 돌보다, ~을 처리하다		
+tend	1526	sense	vi	2		hand		(tend to A의 꼴로) ~을 돌보다, ~을 처리하다		
 tend	1526	sense	vt	3	oewn-tend__2.41.00..	oewn		돌보다, 보살피다		
 tend	1526	sense	vt	4	oewn-tend__2.41.01..	oewn		경영하다, 관리하다		
 tend	1526	pattern		1	1	hand	tend to do	~하는 경향이 있다, 대개 ~하다		
@@ -20346,7 +20346,7 @@ tend	1526	pattern		2	2	hand	tend to A	A를 돌보다, A를 처리하다
 tend	1526	pattern		3	1	hand	tend toward(s) A	A 쪽으로 기우는 경향이 있다		
 usual	1527	sense	adj	1	oewn-usual__3.00.00..	oewn		보통의, 평소의		
 usual	1527	sense	adj	2	oewn-usual__5.00.00.familiar.02	oewn		흔한, 익숙한		
-usual	1527	sense	n	3		hand		늘 하던 것, 늘 먹던 것	C	
+usual	1527	sense	n	3		hand		(the usual의 꼴로) 늘 하던 것, 늘 먹던 것	C	
 usual	1527	phrase		1		hand	as usual	평소처럼, 여느 때처럼		
 usual	1527	phrase		2		hand	business as usual	평소와 다름없음, 평상시대로		
 usual	1527	pattern		1	1	hand	than usual	평소보다		
@@ -20474,7 +20474,7 @@ mission	1542	phrase		2		hand	mission accomplished	임무 완수
 mission	1542	phrase		3		hand	mission statement	(기업 등의) 사명 선언문		
 mission	1542	pattern		1	1	hand	a mission to do	~하는 임무		
 engaged	1543	sense	adj	1	oewn-engaged__5.00.03.attached.01	oewn		약혼한		
-engaged	1543	sense	adj	2		hand		(~에) 참여하고 있는, 종사하는		
+engaged	1543	sense	adj	2		hand		(engaged in의 꼴로) (~에) 참여하고 있는, 종사하는		
 engaged	1543	sense	adj	3	oewn-engaged__5.00.02.busy.00	oewn		몰두한, 열중한		
 engaged	1543	sense	adj	4	oewn-engaged__5.00.00.involved.00	oewn		교전 중인		
 engaged	1543	sense	adj	5	oewn-engaged__5.00.00.occupied.00	oewn		(영국) (전화가) 통화 중인, 사용 중인		
@@ -21022,7 +21022,7 @@ item	1598	sense	n	3	oewn-item__1.24.00..	oewn		세부, 세부 사항	C
 item	1598	sense	n	4	oewn-item__1.09.00..	oewn		(개별) 사항, 조항	C	
 item	1598	sense	n	5		hand		안건, (회의의) 의제	C	
 item	1598	sense	n	6		hand		(뉴스의) 기사, 보도	C	
-item	1598	sense	n	7		hand		(구어) 사귀는 사이, 커플	C	
+item	1598	sense	n	7		hand		(구어, be an item의 꼴로) 사귀는 사이이다, 커플이다	C	
 item	1598	sense	n	8		hand		(시험의) 문항	C	
 item	1598	sense	n	9		hand		(게임) 아이템	C	
 item	1598	sense	adv	10	oewn-item__4.02.00..	oewn		(고어) 또한, 마찬가지로		
@@ -21761,7 +21761,7 @@ stable	1679	sense	adj	5	oewn-stable__5.00.00.unreactive.00	oewn		화학적으로
 stable	1679	sense	n	6	oewn-stable__1.06.00..	oewn		마구간, 외양간	C	
 stable	1679	sense	vt	7	oewn-stable__2.41.00..	oewn		마구간에 넣다		
 customer	1680	sense	n	1	oewn-customer__1.18.00..	oewn		고객, 손님	C	
-customer	1680	sense	n	2		hand		(구어) (어떤 유형의) 사람, 녀석	C	
+customer	1680	sense	n	2		hand		(구어, tough / cool customer 등의 꼴로) (어떤 유형의) 사람, 녀석	C	
 addressed	1681	sense	adj	1	oewn-addressed__3.00.00..	oewn		(우편물이) 수취인이 적힌		
 threat	1682	sense	n	1	oewn-threat__1.26.00..	oewn		위험 요소, 위협	C	
 threat	1682	sense	n	2	oewn-threat__1.10.01..	oewn		협박, 위협 발언	C	
@@ -21874,7 +21874,7 @@ express	1694	sense	adv	13	oewn-express__4.02.00..	oewn		속달로
 express	1694	phrase		1		hand	for the express purpose of doing	오로지 ~할 목적으로		
 express	1694	pattern		1	1	hand	express oneself	자기 생각·감정을 표현하다		
 laid	1695	sense	adj	1	oewn-laid__5.00.00.arranged.00	oewn		계획대로 차린, 정돈된		
-laid	1695	sense	adj	2		hand		(속어) 성관계를 가진		sexual
+laid	1695	sense	adj	2		hand		(속어, get laid의 꼴로) 성관계를 가지다		sexual
 laid	1695	phrase		1		hand	laid-back	(구어) 느긋한, 태평한		
 laid	1695	phrase		2		hand	get laid	(비속어) 성관계를 갖다		sexual,vulgar
 laid	1695	phrase		3		hand	the best-laid plans	아무리 잘 짠 계획도 (어긋날 수 있다)		
@@ -21894,7 +21894,7 @@ ring	1696	sense	vi	12	oewn-ring__2.39.00..	oewn		(종·전화 등이) 울리다
 ring	1696	sense	vi	13	oewn-ring__2.39.04..	oewn		울려 퍼지다, (귀가) 윙윙 울리다		
 ring	1696	sense	vi	14	oewn-ring__2.32.00..	oewn		전화하다, 전화를 걸다		
 ring	1696	sense	vi	15	oewn-ring__2.39.01..	oewn		종을 치다, 타종하다		
-ring	1696	sense	vi	16		hand		~하게 들리다, ~한 느낌을 주다		
+ring	1696	sense	vi	16		hand		(ring true / hollow 등의 꼴로) ~하게 들리다, ~한 느낌을 주다		
 ring	1696	sense	vt	17	oewn-ring__2.32.00..	oewn		~에게 전화하다, ~에게 전화를 걸다		
 ring	1696	sense	vt	18	oewn-ring__2.39.01..	oewn		~을 울리다, ~의 종을 치다		
 ring	1696	sense	vt	19	oewn-ring__2.35.03..	oewn		둘러싸다, 에워싸다		
@@ -21918,7 +21918,7 @@ domain	1697	sense	n	3		hand		(컴퓨터) 도메인	C
 domain	1697	sense	n	4	oewn-domain__1.15.00..	oewn		영토, 지배 지역	C	
 domain	1697	sense	n	5	oewn-domain__1.14.01..	oewn		(수학) 정의역	C	
 domain	1697	sense	n	6	oewn-domain__1.14.00..	oewn		(특정 집단의) 사람들, 세계	C	
-domain	1697	sense	n	7		hand		저작권 소멸 상태, 공유 저작물	U	
+domain	1697	sense	n	7		hand		(public domain의 꼴로) 저작권 소멸 상태, 공유 저작물	U	
 domain	1697	phrase		1		hand	in the public domain	저작권이 소멸된, 널리 공개된		
 fluid	1698	sense	n	1	oewn-fluid__1.27.02..	oewn		유동체, 액체	CU	
 fluid	1698	sense	n	2	oewn-fluid__1.27.00..	oewn		유체	CU	
@@ -22413,7 +22413,7 @@ track	1743	sense	n	9	oewn-track__1.06.06..	oewn		무한궤도, 캐터필러	C
 track	1743	sense	n	10	oewn-track__1.06.04..	oewn		(컴퓨터) 트랙	C	
 track	1743	sense	n	11	oewn-track__1.06.03..	oewn		(음반의) 홈	C	
 track	1743	sense	n	12		hand		(사정·동향의) 파악	U	
-track	1743	sense	n	13		hand		제 궤도, 순조로운 진행	U	
+track	1743	sense	n	13		hand		(on track의 꼴로) 제 궤도에 올라, 순조롭게 진행되어	U	
 track	1743	sense	vt	14	oewn-track__2.39.00..	oewn		(이동 경로를) 추적하다		
 track	1743	sense	vt	15		hand		(변화·진행을) 추적 관찰하다, 기록하다		
 track	1743	sense	vt	16	oewn-track__2.38.00..	oewn		뒤쫓다, 추적하다		
@@ -22433,7 +22433,7 @@ track	1743	phrase		9		hand	track and field	육상 경기
 track	1743	phrase		10		hand	cover one's tracks	흔적을 감추다		
 track	1743	phrase		11		hand	stop in one's tracks	그 자리에 우뚝 멈추다		
 acquired	1744	sense	adj	1	oewn-acquired__5.00.00.noninheritable.00	oewn		후천적인, 획득된		
-acquired	1744	sense	adj	2		hand		(맛·취향이) 차츰 좋아지게 되는		
+acquired	1744	sense	adj	2		hand		(acquired taste의 꼴로) (맛·취향이) 차츰 좋아지게 되는		
 host	1745	sense	n	1	oewn-host__1.18.02..	oewn		(손님을 맞는) 주인, 초대한 사람	C	
 host	1745	sense	n	2	oewn-host__1.18.01..	oewn		사회자, 진행자	C	
 host	1745	sense	n	3	oewn-host__1.14.01..	oewn		주최자, 주최 기관	C	
@@ -23404,7 +23404,7 @@ kill	1843	sense	vt	5	oewn-kill__2.41.01..	oewn		(법안을) 부결시키다, 무
 kill	1843	sense	vt	6	oewn-kill__2.30.03..	oewn		(엔진을) 끄다, 멈추게 하다		
 kill	1843	sense	vt	7	oewn-kill__2.30.04..	oewn		녹초로 만들다, 지치게 하다		
 kill	1843	sense	vt	8	oewn-kill__2.37.00..	oewn		(구어) 배꼽 빠지게 하다		
-kill	1843	sense	vt	9		hand		(구어) 끝내주게 해내다, 아주 잘하다		
+kill	1843	sense	vt	9		hand		(구어, kill it의 꼴로) 끝내주게 해내다, 아주 잘하다		
 kill	1843	sense	vt	10	oewn-kill__2.30.02..	oewn		(맛·효과를) 망치다, 없애다		
 kill	1843	sense	vt	11	oewn-kill__2.30.00..	oewn		(글을) 삭제하다, 빼다		
 kill	1843	sense	vt	12	oewn-kill__2.34.00..	oewn		(술을) 다 마셔 버리다		
@@ -23585,7 +23585,7 @@ pleasure	1866	sense	n	3	oewn-pleasure__1.04.02..	oewn		낙, 즐길 거리	C
 pleasure	1866	sense	n	4	oewn-pleasure__1.09.01..	oewn		(격식) 뜻, 의향	U	
 pleasure	1866	sense	n	5	oewn-pleasure__1.04.01..	oewn		성적 쾌락	U	sexual
 pleasure	1866	sense	vt	6	L313574-S2	wikidata		성적 쾌락을 주다		sexual
-pleasure	1866	sense	interj	7		hand		천만에요, 기꺼이요		
+pleasure	1866	sense	interj	7		hand		(my pleasure의 꼴로) 천만에요, (with pleasure의 꼴로) 기꺼이요		
 pleasure	1866	phrase		1		hand	with pleasure	기꺼이, 좋고말고요		
 pleasure	1866	phrase		2		hand	my pleasure	천만에요, 제가 좋아서 한 일이에요		
 pleasure	1866	phrase		3		hand	for pleasure	재미로, 즐기려고		
@@ -24239,7 +24239,7 @@ driving	1938	phrase		3		hand	driving test	운전면허 시험
 driving	1938	phrase		4		hand	driving school	운전 학원		
 spectrum	1939	sense	n	1	oewn-spectrum__1.07.00..	oewn		범위, 전 영역	C	
 spectrum	1939	sense	n	2	oewn-spectrum__1.19.00..	oewn		스펙트럼	C	
-spectrum	1939	sense	n	3		hand		(구어) 자폐 스펙트럼	C	
+spectrum	1939	sense	n	3		hand		(구어, the spectrum의 꼴로) 자폐 스펙트럼	C	
 spectrum	1939	sense	n	4		hand		(통신) 주파수 대역	U	
 spectrum	1939	phrase		1		hand	across the spectrum	전반에 걸쳐, 각계각층에서		
 spectrum	1939	phrase		2		hand	at the other end of the spectrum	정반대 쪽에서는, 그 반대 극단에는		
@@ -24447,7 +24447,7 @@ border	1959	sense	n	5	oewn-border__1.06.01..	oewn		(장식용) 돋을새김 띠	
 border	1959	sense	vt	6	oewn-border__2.35.00..	oewn		(국경 등이) 접하다, 인접하다		
 border	1959	sense	vt	7	oewn-border__2.35.01..	oewn		~을 둘러싸다, 에워싸다		
 border	1959	sense	vt	8	oewn-border__2.40.00..	oewn		테두리를 두르다, 가장자리를 장식하다		
-border	1959	sense	vi	9		hand		(~에) 가깝다, 거의 ~이다		
+border	1959	sense	vi	9		hand		(border on A의 꼴로) A에 가깝다, 거의 A이다		
 border	1959	phrase		1		hand	border on A	A와 접하다, A에 인접하다		
 border	1959	phrase		2		hand	border on A	거의 A에 가깝다, A나 다름없다		
 border	1959	phrase		3		hand	border control	국경 통제, 출입국 관리		
@@ -25081,7 +25081,7 @@ supporting	2049	sense	adj	2	oewn-supporting__5.00.00.bearing.00	oewn		하중을 
 supporting	2049	sense	adj	3		hand		조연의, 보조적인, 뒷받침하는		
 supporting	2049	sense	n	4	oewn-supporting__1.04.00..	oewn		지지, 받침	C	
 picked	2050	sense	adj	1	L1016862-S1	wikidata		엄선된, 골라 뽑은		
-ought	2051	sense	aux	1		hand		~해야 한다, ~하는 게 좋다		
+ought	2051	sense	aux	1		hand		(ought to do의 꼴로) ~해야 한다, ~하는 게 좋다		
 ought	2051	sense	aux	2		hand		~일 것이다		
 ought	2051	pattern		1	1	hand	ought to do	~해야 한다		
 ought	2051	pattern		2	1	hand	ought not to do	~해서는 안 된다		
@@ -25273,7 +25273,7 @@ depend	2074	pattern		1	1	hand	depend on / upon A	A에 달려 있다
 depend	2074	pattern		2	1	hand	depend on wh- ...	…인지에 달려 있다		
 depend	2074	pattern		3	2	hand	depend on A for B	B를 A에 의존하다		
 depend	2074	pattern		4	2	hand	depend on A to do	A가 ~할 것이라고 믿다		
-composed	2075	sense	adj	1		hand		(~로) 구성된, 이루어진		
+composed	2075	sense	adj	1		hand		(composed of의 꼴로) (~로) 구성된, 이루어진		
 composed	2075	sense	adj	2	oewn-composed__3.00.00..	oewn		침착한, 차분한		
 composed	2075	pattern		1	1	hand	be composed of A	A로 구성되어 있다		
 serving	2076	sense	n	1	oewn-serving__1.13.00..	oewn		1인분	C	
@@ -26763,7 +26763,7 @@ plastic	2250	sense	adj	4		hand		(구어) 가짜 같은, 인위적인
 plastic	2250	sense	adj	5	oewn-plastic__5.00.00.elastic.00	oewn		가소성의, 빚어 만들 수 있는		
 plastic	2250	sense	adj	6	oewn-plastic__5.00.00.impressionable.00	oewn		쉽게 영향받는, 잘 물드는		
 plastic	2250	sense	adj	7	oewn-plastic__5.00.00.constructive.00	oewn		형성하는, 조형의		
-plastic	2250	sense	adj	8		hand		(의학) 성형의		
+plastic	2250	sense	adj	8		hand		(의학, plastic surgery / surgeon의 꼴로) 성형의		
 plastic	2250	phrase		1		hand	plastic bag	비닐봉지		
 plastic	2250	phrase		2		hand	plastic surgery	성형 수술		
 plastic	2250	phrase		3		hand	plastic surgeon	성형외과 의사		
@@ -26826,7 +26826,7 @@ tube	2259	sense	n	3	oewn-tube__1.06.01..	oewn		(영국) 지하철	C
 tube	2259	sense	n	4	oewn-tube__1.25.00..	oewn		관 모양의 것, 통	C	
 tube	2259	sense	n	5	oewn-tube__1.08.00..	oewn		(해부) 관 모양 기관	C	
 tube	2259	sense	n	6	oewn-tube__1.06.02..	oewn		진공관	C	
-tube	2259	sense	n	7		hand		(미국·구어) 텔레비전	C	
+tube	2259	sense	n	7		hand		(미국·구어, the tube의 꼴로) 텔레비전	C	
 tube	2259	sense	vi	8	oewn-tube__2.38.02..	oewn		튜브를 타고 떠다니다		
 tube	2259	sense	vt	9	oewn-tube__2.40.00..	oewn		관을 끼우다		
 tube	2259	sense	vt	10	oewn-tube__2.35.00..	oewn		관 속에 넣다		
@@ -28452,9 +28452,9 @@ absorption	2483	pattern		1	2	hand	absorption in A	A에 대한 몰두, A에 열�
 shut	2484	sense	vt	1	oewn-shut__2.35.00..	oewn		닫다		
 shut	2484	sense	vt	2		hand		(눈을) 감다, (입을) 다물다		
 shut	2484	sense	vt	3	oewn-shut__2.41.00..	oewn		막다, 차단하다		
-shut	2484	sense	vt	4		hand		폐쇄하다, (기계를) 끄다, 중단시키다		
+shut	2484	sense	vt	4		hand		(shut down의 꼴로) 폐쇄하다, (기계를) 끄다, 중단시키다		
 shut	2484	sense	vi	5	oewn-shut__2.35.06..	oewn		닫히다		
-shut	2484	sense	vi	6		hand		(구어) 입 다물다, 조용히 하다		
+shut	2484	sense	vi	6		hand		(구어, shut up의 꼴로) 입 다물다, 조용히 하다		
 shut	2484	sense	vi	7		hand		(가게 등이) 문을 닫다, 영업을 마치다		
 shut	2484	sense	adj	8	oewn-shut__3.00.00..	oewn		닫힌		
 shut	2484	sense	adj	9	oewn-shut__3.00.02..	oewn		감긴, 다문		
@@ -28471,7 +28471,7 @@ shut	2484	phrase		10		hand	shut one's eyes to A	A를 못 본 척하다, 외면�
 shut	2484	phrase		11		hand	an open-and-shut case	(구어) 명백한 사건, 뻔한 일		
 shut	2484	phrase		12		hand	put up or shut up	(구어) 증명하든지 입 다물든지 하라		
 finger	2485	sense	n	1	oewn-finger__1.08.00..	oewn		손가락	C	
-finger	2485	sense	n	2		hand		(구어) 가운뎃손가락 욕	C	
+finger	2485	sense	n	2		hand		(구어, the finger의 꼴로) 가운뎃손가락 욕	C	
 finger	2485	sense	n	3	oewn-finger__1.06.00..	oewn		(장갑의) 손가락 부분	C	
 finger	2485	sense	n	4	oewn-finger__1.23.01..	oewn		손가락 너비	C	
 finger	2485	sense	n	5		hand		손가락 모양의 가늘고 긴 것	C	
@@ -28879,7 +28879,7 @@ stuff	2544	sense	vt	11	oewn-stuff__2.30.00..	oewn		(요리에) 속을 채우다
 stuff	2544	sense	vt	12	oewn-stuff__2.30.02..	oewn		꽉 채우다		
 stuff	2544	sense	vt	13	oewn-stuff__2.35.01..	oewn		~을 막다, 막히게 하다		
 stuff	2544	sense	vt	14	oewn-stuff__2.30.12..	oewn		박제하다, 속을 채우다		
-stuff	2544	sense	vt	15		hand		잔뜩 먹다, 게걸스럽게 먹다		
+stuff	2544	sense	vt	15		hand		(stuff oneself의 꼴로) 잔뜩 먹다, 게걸스럽게 먹다		
 stuff	2544	phrase		1		hand	and stuff	(구어) …같은 것, 기타 등등		
 stuff	2544	phrase		2		hand	know one's stuff	(구어) 자기 분야를 잘 알다		
 stuff	2544	phrase		3		hand	stuff one's face	(구어) 게걸스럽게 먹다		
@@ -29050,7 +29050,7 @@ migration	2572	sense	n	2	oewn-migration__1.11.00..	oewn		(동물) 이동, 회유
 migration	2572	sense	n	3	oewn-migration__1.14.00..	oewn		이동하는 무리	C	
 migration	2572	sense	n	4	oewn-migration__1.11.01..	oewn		(화학) 이동, 전이	CU	
 migration	2572	sense	n	5		hand		(컴퓨터) 이전, 마이그레이션	CU	
-regardless	2573	sense	adv	1		hand		~에 상관없이, ~와 관계없이		
+regardless	2573	sense	adv	1		hand		(regardless of의 꼴로) ~에 상관없이, ~와 관계없이		
 regardless	2573	sense	adv	2	oewn-regardless__4.02.00..	oewn		그럼에도 불구하고, 아랑곳없이		
 regardless	2573	sense	adj	3	oewn-regardless__5.00.00.heedless.00	oewn		무분별한, 개의치 않는		
 regardless	2573	pattern		1	1	hand	regardless of A	A에 상관없이, A와 관계없이		
@@ -29592,7 +29592,7 @@ welcome	2639	sense	vt	1	oewn-welcome__2.40.00..	oewn		환영하다, 기꺼이 �
 welcome	2639	sense	vt	2	oewn-welcome__2.32.00..	oewn		맞이하다		
 welcome	2639	sense	vt	3	oewn-welcome__2.35.00..	oewn		(집에) 맞아들이다		
 welcome	2639	sense	adj	4	oewn-welcome__3.00.00..	oewn		반가운, 기쁜		
-welcome	2639	sense	adj	5		hand		마음대로 ~해도 되는		
+welcome	2639	sense	adj	5		hand		(be welcome to do의 꼴로) 마음대로 ~해도 되는		
 welcome	2639	sense	n	6	oewn-welcome__1.10.00..	oewn		환영, 환대	C	
 welcome	2639	sense	n	7	oewn-welcome__1.26.00..	oewn		환영받음	U	
 welcome	2639	sense	interj	8	L479473-S1	wikidata		어서 와, 환영해		
@@ -29674,7 +29674,7 @@ dear	2652	sense	adj	4	oewn-dear__5.00.00.sincere.00	oewn		간절한, 진심 어�
 dear	2652	sense	adj	5	oewn-dear__5.00.00.expensive.00	oewn		(영국) 값비싼, 비싼		
 dear	2652	sense	n	6	oewn-dear__1.18.00..	oewn		(호칭) 얘, 자기, 여보	C	
 dear	2652	sense	n	7	oewn-dear__1.18.01..	oewn		착하고 다정한 사람, 귀염둥이	C	
-dear	2652	sense	interj	8		hand		이런, 저런, 어머나		
+dear	2652	sense	interj	8		hand		(oh dear / dear me의 꼴로) 이런, 저런, 어머나		
 dear	2652	sense	adv	9	oewn-dear__4.02.00..	oewn		비싸게, 큰 대가를 치르고		
 dear	2652	sense	adv	10	oewn-dear__4.02.01..	oewn		다정하게, 애정 어리게		
 dear	2652	phrase		1		hand	oh dear	이런, 어머나		
@@ -30006,7 +30006,7 @@ tons	2697	sense	adv	2		hand		(구어) 훨씬, 아주 많이
 tons	2697	pattern		1	1	hand	tons of A	(구어) 엄청 많은 A		
 proceed	2698	sense	vi	1	oewn-proceed__2.38.00..	oewn		나아가다, 진행하다		
 proceed	2698	sense	vi	2	oewn-proceed__2.42.00..	oewn		계속하다, 이어 가다		
-proceed	2698	sense	vi	3		hand		이어서 ~하다, 그다음 ~하기 시작하다		
+proceed	2698	sense	vi	3		hand		(proceed to do의 꼴로) 이어서 ~하다, 그다음 ~하기 시작하다		
 proceed	2698	sense	vi	4	oewn-proceed__2.41.00..	oewn		(일을) 처리해 나가다, 조치를 취하다		
 proceed	2698	sense	vi	5	oewn-proceed__2.30.00..	oewn		진행되다, 되어 가다		
 proceed	2698	sense	vi	6	oewn-proceed__2.32.00..	oewn		말을 계속하다, 이어 말하다		
@@ -30816,7 +30816,7 @@ victory	2792	phrase		1		hand	landslide victory	압승, 압도적 승리
 victory	2792	phrase		2		hand	Pyrrhic victory	상처뿐인 승리		
 victory	2792	pattern		1	1	hand	victory over A	A에 대한 승리, A를 이김		
 tied	2793	sense	adj	1	oewn-tied__5.00.00.equal.00	oewn		동점의		
-tied	2793	sense	adj	2		hand		~와 연관된, ~에 매인, ~에 연동된		
+tied	2793	sense	adj	2		hand		(tied to의 꼴로) ~와 연관된, ~에 매인, ~에 연동된		
 tied	2793	sense	adj	3	oewn-tied__5.00.00.bound.01	oewn		단단히 묶인		
 tied	2793	sense	adj	4	oewn-tied__5.00.00.united.00	oewn		결속된		
 tied	2793	sense	adj	5	oewn-tied__3.00.00..	oewn		끈으로 묶인		
@@ -30883,7 +30883,7 @@ tip	2797	phrase		5		hand	tip the scales	판세를 바꾸다, 결정적 영향을
 tip	2797	phrase		6		hand	tip one's hat (to A)	(A에게) 모자를 살짝 들어 인사하다, 경의를 표하다		
 tip	2797	pattern		1	14	hand	be tipped to do / as A	~할 것으로 / A로 유력하게 꼽히다		
 tired	2798	sense	adj	1	oewn-tired__3.00.00..	oewn		지친, 피곤한		
-tired	2798	sense	adj	2		hand		(~에) 싫증 난, 질린		
+tired	2798	sense	adj	2		hand		(tired of의 꼴로) ~에 싫증 난, ~에 질린		
 tired	2798	sense	adj	3	oewn-tired__5.00.00.unoriginal.00	oewn		진부한, 뻔한		
 tired	2798	sense	adj	4		hand		낡은, 허름한		
 tired	2798	phrase		1		hand	sick and tired of A	A에 진저리가 나는, 신물이 나는		
@@ -31191,7 +31191,7 @@ neutral	2849	sense	adj	4	oewn-neutral__3.00.00..	oewn		무채색의
 neutral	2849	sense	adj	5	oewn-neutral__5.00.00.colorless.03	oewn		개성 없는, 평범한		
 neutral	2849	sense	adj	6	oewn-neutral__5.00.00.unreactive.00	oewn		(화학) 반응하지 않는, 비활성의		
 neutral	2849	sense	adj	7	oewn-neutral__5.00.00.uncharged.00	oewn		(전기) 중성의		
-neutral	2849	sense	adj	8		hand		(탄소 배출) 중립의		
+neutral	2849	sense	adj	8		hand		(carbon neutral의 꼴로) 탄소 중립의		
 neutral	2849	sense	adj	9		hand		(화학) 중성의		
 neutral	2849	sense	n	10	oewn-neutral__1.18.00..	oewn		중립자, 중립국	C	
 neutral	2849	sense	n	11		hand		(기어의) 중립	U	
@@ -31269,7 +31269,7 @@ switch	2857	phrase		6		hand	bait and switch	미끼 상술
 switch	2857	pattern		1	6	hand	switch (from A) to B	(A에서) B로 바꾸다, 옮기다		
 switch	2857	pattern		2	3	hand	switch A for B	A를 B로 바꾸다		
 laugh	2858	sense	vi	1	oewn-laugh__2.29.00..	oewn		웃다		
-laugh	2858	sense	vi	2		hand		~을 비웃다, ~을 보고 웃다		
+laugh	2858	sense	vi	2		hand		(laugh at의 꼴로) ~을 비웃다, ~을 보고 웃다		
 laugh	2858	sense	n	3	oewn-laugh__1.10.00..	oewn		웃음소리	C	
 laugh	2858	sense	n	4	oewn-laugh__1.10.01..	oewn		웃기는 얘기	C	
 laugh	2858	sense	n	5	oewn-laugh__1.10.02..	oewn		웃는 표정, 웃음	C	
@@ -33087,7 +33087,7 @@ progressive	3131	phrase		1		hand	progressive tax	누진세
 progressive	3131	phrase		2		hand	present progressive	현재진행형		
 progressive	3131	phrase		3		hand	past progressive	과거진행형		
 progressive	3131	phrase		4		hand	progressive rock	프로그레시브 록		
-inspired	3132	sense	adj	1		hand		~에서 영감을 받은, ~풍의		
+inspired	3132	sense	adj	1		hand		(A-inspired / inspired by A의 꼴로) ~에서 영감을 받은, ~풍의		
 inspired	3132	sense	adj	2	oewn-inspired__5.00.00.glorious.00	oewn		영감이 넘치는, 탁월한		
 inspired	3132	pattern		1	1	hand	inspired by A	A에서 영감을 받은		
 inspired	3132	pattern		2	1	hand	inspired to do	~하고 싶은 의욕이 생긴		
@@ -33163,7 +33163,7 @@ artificial	3146	phrase		3		hand	artificial respiration	인공호흡
 artificial	3146	phrase		4		hand	artificial insemination	인공수정		
 artificial	3146	phrase		5		hand	artificial turf	인조 잔디		
 artificial	3146	phrase		6		hand	artificial selection	인위 선택		
-coupled	3147	sense	adj	1		hand		~와 더불어, ~에 더해		
+coupled	3147	sense	adj	1		hand		(coupled with의 꼴로) ~와 더불어, ~에 더해		
 coupled	3147	sense	adj	2	oewn-coupled__5.00.00.united.00	oewn		짝지어진, 결합된		
 coupled	3147	sense	adj	3	oewn-coupled__5.00.00.connected.00	oewn		연결된, 이어진		
 coupled	3147	pattern		1	1	hand	coupled with A	A와 결합되어, A에 더해		
@@ -33250,7 +33250,7 @@ dozen	3156	pattern		1	1	hand	a dozen A	12개의 A
 dozen	3156	pattern		2	2	hand	dozens of A	수십 개의 A, 많은 A		
 colors	3157	sense	n	1	oewn-colors__1.06.01..	oewn		(학교 등의) 표지, 상징색	C	
 colors	3157	sense	n	2	oewn-colors__1.06.00..	oewn		국기	C	
-colors	3157	sense	n	3		hand		본색, 본심	C	
+colors	3157	sense	n	3		hand		(one's true colors의 꼴로) 본색, 본심	C	
 colors	3157	phrase		1		hand	show one's true colors	본색을 드러내다		
 colors	3157	phrase		2		hand	with flying colors	훌륭하게, 보기 좋게		
 variance	3158	sense	n	1	oewn-variance__1.07.00..	oewn		차이, 불일치, 어긋남	CU	
@@ -33335,7 +33335,7 @@ personally	3167	sense	adv	4	oewn-personally__4.02.00..	oewn		인간적으로, �
 personally	3167	phrase		1		hand	take A personally	A를 기분 나쁘게 받아들이다		
 recovered	3168	sense	adj	1	oewn-recovered__5.00.00.well.01	oewn		회복된, 완쾌된		
 recovered	3168	sense	adj	2	oewn-recovered__5.00.00.found.00	oewn		되찾은, 회수된		
-bars	3169	sense	n	1		hand		철창, 감옥	C	
+bars	3169	sense	n	1		hand		(behind bars의 꼴로) 철창 안에, 감옥에 갇혀	C	
 bars	3169	sense	n	2	oewn-bars__1.06.00..	oewn		평행봉	C	
 bars	3169	sense	n	3		hand		(힙합) 랩 가사, 랩 구절	C	
 bars	3169	phrase		1		hand	behind bars	철창 안에 갇힌, 수감 중인		
@@ -33426,7 +33426,7 @@ humanity	3185	sense	n	4		hand		인문학	C
 humanity	3185	phrase		1		hand	crime against humanity	반인도적 범죄		
 steam	3186	sense	n	1	oewn-steam__1.27.00..	oewn		증기, 김, 수증기	U	
 steam	3186	sense	n	2		hand		(비유) 기운, 추진력	U	
-steam	3186	sense	n	3		hand		(쌓인 감정의) 발산, 분풀이	U	
+steam	3186	sense	n	3		hand		(let / blow off steam의 꼴로) (쌓인 감정을) 발산하다, 스트레스를 풀다	U	
 steam	3186	sense	vt	4	oewn-steam__2.30.00..	oewn		~을 찌다		
 steam	3186	sense	vt	5	oewn-steam__2.35.00..	oewn		증기로 세척하다		
 steam	3186	sense	vi	6	oewn-steam__2.30.00..	oewn		찌다, 김이 오르다		
@@ -34331,7 +34331,7 @@ retired	3332	sense	adj	1	oewn-retired__5.00.00.inactive.08	oewn		은퇴한, 물�
 retired	3332	sense	adj	2		hand		(번호·제품 등이) 더는 쓰이지 않는		
 stuck	3333	sense	adj	1	oewn-stuck__3.00.00..	oewn		꼼짝 못 하는, 갇힌		
 stuck	3333	sense	adj	2	oewn-stuck__5.00.00.perplexed.00	oewn		막막한, 난처한		
-stuck	3333	sense	adj	3		hand		(원치 않는 것을) 떠안은, 떠맡은		
+stuck	3333	sense	adj	3		hand		(stuck with의 꼴로) (원치 않는 것을) 떠안은, 떠맡은		
 stuck	3333	phrase		1		hand	stuck up	(구어) 거만한, 잘난 체하는		
 stuck	3333	phrase		2		hand	stuck in a rut	틀에 박힌 생활을 하는		
 stuck	3333	phrase		3		hand	stuck on A	(구어) A에게 푹 빠진		
@@ -34442,7 +34442,7 @@ cap	3355	sense	n	6	oewn-cap__1.17.00..	oewn		(식물의) 덮개 조직	C
 cap	3355	sense	n	7	oewn-cap__1.06.04..	oewn		(치아) 씌움, 크라운	C	
 cap	3355	sense	n	8	oewn-cap__1.06.05..	oewn		뇌관, 기폭 장치	C	
 cap	3355	sense	n	9	oewn-cap__1.06.01..	oewn		(기둥의) 머리 장식	C	
-cap	3355	sense	n	10		hand		(경제) 시가총액	C	
+cap	3355	sense	n	10		hand		(경제, market cap의 꼴로) 시가총액	C	
 cap	3355	sense	n	11		hand		(속어) 거짓말, 뻥	C	
 cap	3355	sense	n	12		hand		(스포츠) 국가대표 출전	C	
 cap	3355	sense	vt	13	oewn-cap__2.30.00..	oewn		(수·양을) 제한하다		
@@ -34771,7 +34771,7 @@ blame	3420	pattern		1	1	hand	blame A for B	B를 A의 탓으로 돌리다, B로 A
 blame	3420	pattern		2	1	hand	blame B on A	B를 A의 탓으로 돌리다		
 op	3421	sense	n	1		hand		(구어) 작전, 수술	C	
 op	3421	sense	n	2		hand		(음악) 작품 번호	C	
-op	3421	sense	n	3		hand		(구어) 기회, 촬영 기회	C	
+op	3421	sense	n	3		hand		(구어, photo op의 꼴로) 사진 촬영 기회	C	
 op	3421	phrase		1		hand	op-ed	(신문의) 외부 기고문, 기명 칼럼		
 op	3421	phrase		2		hand	photo op	(구어) 사진 촬영 기회, 홍보용 사진 행사		
 processed	3422	sense	adj	1	oewn-processed__5.00.00.prepared.00	oewn		가공된, 처리된		
@@ -34874,7 +34874,7 @@ settle	3430	sense	vi	17	oewn-settle__2.32.02..	oewn		합의하다, 화해하다
 settle	3430	sense	vi	18	oewn-settle__2.38.09..	oewn		(침전으로) 맑아지다		
 settle	3430	sense	vi	19	oewn-settle__2.38.04..	oewn		가라앉다, 침전하다		
 settle	3430	sense	vi	20	oewn-settle__2.30.13..	oewn		(어둠이) 내리다		
-settle	3430	sense	vi	21		hand		(~으로) 정하다, 결정하다		
+settle	3430	sense	vi	21		hand		(settle on의 꼴로) (~으로) 정하다, 결정하다		
 settle	3430	sense	vi	22		hand		편히 앉다, 편히 자리 잡다		
 settle	3430	sense	n	23	oewn-settle__1.06.00..	oewn		등받이 긴 나무 의자	C	
 settle	3430	phrase		1		hand	settle down	자리 잡고 정착하다, 결혼해 안정되다		
@@ -36298,7 +36298,7 @@ associate	3680	pattern		3	3	hand	associate with A	A와 어울리다, 교제하�
 asleep	3681	sense	adj	1	oewn-asleep__3.00.00..	oewn		잠든, 자고 있는		
 asleep	3681	sense	adj	2	oewn-asleep__5.00.00.insensible.00	oewn		저린, 감각이 없는		
 asleep	3681	sense	adj	3	oewn-asleep__5.00.00.dead.01	oewn		(완곡) 영면한, 죽은		
-asleep	3681	sense	adj	4		hand		방심한, 손 놓고 있는		
+asleep	3681	sense	adj	4		hand		(asleep at the wheel / switch의 꼴로) 방심한, 손 놓고 있는		
 asleep	3681	phrase		1		hand	fall asleep	잠들다		
 asleep	3681	phrase		2		hand	fast asleep / sound asleep	깊이 잠든		
 asleep	3681	phrase		3		hand	asleep at the wheel	방심하다, 직무를 소홀히 하다		
@@ -36317,7 +36317,7 @@ sixty	3684	phrase		1		hand	in one's sixties	60대에
 sixty	3684	phrase		2		hand	the sixties	1960년대		
 possessed	3685	sense	adj	1	oewn-possessed__3.01.00..	oewn		악령에 씐, 귀신 들린		
 possessed	3685	sense	adj	2	oewn-possessed__5.00.00.controlled.00	oewn		사로잡힌, 홀린		
-possessed	3685	sense	adj	3		hand		~을 지닌, ~을 갖춘		
+possessed	3685	sense	adj	3		hand		(possessed of A의 꼴로) A를 지닌, A를 갖춘		
 possessed	3685	phrase		1		hand	like a man possessed	미친 듯이, 무엇에 홀린 듯이		
 possessed	3685	pattern		1	3	hand	be possessed of A	(격식) A를 지니고 있다		
 prospective	3686	sense	adj	1	oewn-prospective__3.00.00..	oewn		예비의, 장래의, 잠재적인		
@@ -36595,7 +36595,7 @@ practically	3737	sense	adv	1	oewn-practically__4.02.00..	oewn		거의, 사실상
 practically	3737	sense	adv	2	oewn-practically__4.02.01..	oewn		실용적으로, 실제적으로		
 upward	3738	sense	adv	1	oewn-upward__4.02.00..	oewn		위쪽으로, 위로		
 upward	3738	sense	adv	2	oewn-upward__4.02.01..	oewn		~부터 그 이후로		
-upward	3738	sense	adv	3		hand		(수량) ~ 이상, ~ 넘게		
+upward	3738	sense	adv	3		hand		(upward / upwards of의 꼴로) (수량) ~ 이상, ~ 넘게		
 upward	3738	sense	adj	4	oewn-upward__5.00.00.ascending.00	oewn		위로 올라가는, 상승하는		
 upward	3738	sense	adj	5	oewn-upward__5.00.00.up.00	oewn		위를 향한, 위쪽으로 향한		
 upward	3738	phrase		1		hand	upward mobility	(사회적) 신분 상승		
@@ -36631,7 +36631,7 @@ insured	3746	sense	adj	1	oewn-insured__3.00.00..	oewn		보험에 든, 보험으�
 insured	3746	sense	n	2	oewn-insured__1.18.00..	oewn		피보험자	C	
 mad	3747	sense	adj	1	oewn-mad__5.00.00.angry.00	oewn		(구어) 화난, 성난		
 mad	3747	sense	adj	2	oewn-mad__5.00.00.insane.00	oewn		미친, 정신이 나간		
-mad	3747	sense	adj	3		hand		~에 푹 빠진, ~을 몹시 좋아하는		
+mad	3747	sense	adj	3		hand		(mad about A의 꼴로) A에 푹 빠진, A를 몹시 좋아하는		
 mad	3747	sense	adj	4	oewn-mad__5.00.00.foolish.00	oewn		터무니없는, 어리석은		
 mad	3747	sense	adj	5	oewn-mad__5.00.00.wild.02	oewn		미친 듯한, 열광적인		
 mad	3747	sense	adj	6		hand		(동물이) 광견병에 걸린, 사나운		
@@ -36916,7 +36916,7 @@ flag	3778	sense	vt	8		hand		(문제로) 지적하다, 신고하다
 flag	3778	sense	vt	9	oewn-flag__2.30.00..	oewn		표시하다		
 flag	3778	sense	vt	10	oewn-flag__2.32.00..	oewn		~을 깃발로 신호하다		
 flag	3778	sense	vt	11	oewn-flag__2.36.00..	oewn		깃발로 장식하다		
-flag	3778	sense	vt	12		hand		(손을 흔들어 차를) 세우다		
+flag	3778	sense	vt	12		hand		(주로 flag down의 꼴로) (손을 흔들어 차를) 세우다		
 flag	3778	sense	vi	13	oewn-flag__2.30.01..	oewn		약해지다, 누그러지다		
 flag	3778	sense	vi	14	oewn-flag__2.38.01..	oewn		축 늘어지다, 처지다		
 flag	3778	sense	vi	15	oewn-flag__2.32.00..	oewn		깃발로 신호하다		
@@ -37223,7 +37223,7 @@ void	3820	sense	n	2	oewn-void__1.26.00..	oewn		무, 허무	C
 void	3820	sense	n	3		hand		공허함, 허전함	C	
 void	3820	sense	adj	4	oewn-void__5.00.00.invalid.00	oewn		무효의, 효력이 없는		
 void	3820	sense	adj	5	oewn-void__5.00.00.empty.00	oewn		빈, 텅 빈		
-void	3820	sense	adj	6		hand		(~이) 전혀 없는		
+void	3820	sense	adj	6		hand		(void of A의 꼴로) A가 전혀 없는		
 void	3820	sense	vt	7	oewn-void__2.41.00..	oewn		무효로 하다, 무효화하다		
 void	3820	sense	vt	8	oewn-void__2.30.04..	oewn		비우다, 치우다		
 void	3820	sense	vt	9	oewn-void__2.29.00..	oewn		배설하다, 배출하다		
@@ -37974,7 +37974,7 @@ lord	3969	sense	n	2	oewn-lord__1.18.03..	oewn		귀족	C
 lord	3969	sense	n	3	oewn-lord__1.18.01..	oewn		영주, 지배자, 군주	C	
 lord	3969	sense	n	4		hand		(분야의) 거물, 두목	C	
 lord	3969	sense	n	5		hand		(귀족 칭호) ~경	C	
-lord	3969	sense	vt	6		hand		(남에게) 군림하다, 으스대다		
+lord	3969	sense	vt	6		hand		(lord it over의 꼴로) (남에게) 군림하다, 으스대다		
 lord	3969	sense	vt	7	oewn-lord__2.41.00..	oewn		귀족으로 봉하다		
 lord	3969	sense	interj	8		hand		맙소사, 세상에, 이런		
 lord	3969	phrase		1		hand	lord it over A	A 위에 군림하다, A에게 으스대다		
@@ -38227,7 +38227,7 @@ softly	4006	sense	adv	4	oewn-softly__4.02.03..	oewn		(음악) 여리게, 부드�
 indirectly	4007	sense	adv	1	oewn-indirectly__4.02.00..	oewn		간접적으로, 우회하여		
 allowance	4008	sense	n	1	oewn-allowance__1.21.00..	oewn		수당, 지급액	C	
 allowance	4008	sense	n	2		hand		용돈	C	
-allowance	4008	sense	n	3		hand		참작, 고려	CU	
+allowance	4008	sense	n	3		hand		(make allowance(s) for의 꼴로) ~을 참작하다, ~을 고려하다	CU	
 allowance	4008	sense	n	4	oewn-allowance__1.21.02..	oewn		실비 보상금, 경비 지원금	C	
 allowance	4008	sense	n	5	oewn-allowance__1.21.01..	oewn		가감액, 조정액	C	
 allowance	4008	sense	n	6	oewn-allowance__1.07.00..	oewn		여유, 허용 범위	CU	
@@ -38887,7 +38887,7 @@ excuse	4113	sense	vt	6	oewn-excuse__2.32.01..	oewn		변명하다, 옹호하다
 excuse	4113	sense	vt	7	oewn-excuse__2.32.03..	oewn		정당화하다, 이유가 되다		
 excuse	4113	sense	vt	8	oewn-excuse__2.32.02..	oewn		눈감아 주다, 관대히 봐주다		
 excuse	4113	sense	vt	9	oewn-excuse__2.32.05..	oewn		(약속에서) 빠지겠다고 청하다		
-excuse	4113	sense	interj	10		hand		실례합니다, 죄송합니다		
+excuse	4113	sense	interj	10		hand		(excuse me의 꼴로) 실례합니다, 죄송합니다		
 excuse	4113	phrase		1		hand	make an excuse	핑계를 대다, 변명하다		
 excuse	4113	phrase		2		hand	excuse my French	(욕설 뒤에) 말이 거칠어서 미안하다		
 excuse	4113	pattern		1	1	hand	excuse for A / doing	A·~하는 것에 대한 핑계		
@@ -39579,7 +39579,7 @@ perceive	4237	pattern		1	3	hand	perceive A as B	A를 B로 인식하다
 perceive	4237	pattern		2	3	hand	perceive A to be B	A를 B라고 여기다		
 posed	4238	sense	adj	1	oewn-posed__3.44.00..	oewn		포즈를 취한, 연출된		
 fitted	4239	sense	adj	1	oewn-fitted__3.44.00..	oewn		몸에 맞는, 꼭 맞는		
-fitted	4239	sense	adj	2		hand		~을 갖춘, ~이 장착된		
+fitted	4239	sense	adj	2		hand		(fitted with A의 꼴로) A를 갖춘, A가 장착된		
 fitted	4239	phrase		1		hand	fitted sheet	매트리스에 씌우는 시트		
 fitted	4239	phrase		2		hand	fitted carpet	방 크기에 맞춰 깐 카펫		
 fitted	4239	pattern		1	2	hand	be fitted with A	A가 갖춰져 있다		
@@ -40081,7 +40081,7 @@ spontaneous	4328	sense	adj	1	oewn-spontaneous__3.00.00..	oewn		자발적인, 저
 spontaneous	4328	sense	adj	2	oewn-spontaneous__5.00.00.unscripted.00	oewn		즉흥적인		
 spontaneous	4328	phrase		1		hand	spontaneous combustion	자연 발화		
 inclined	4329	sense	adj	1	oewn-inclined__3.00.02..	oewn		~하는 경향이 있는		
-inclined	4329	sense	adj	2		hand		(~에) 소질이 있는, 관심이 있는		
+inclined	4329	sense	adj	2		hand		(부사 + inclined의 꼴로) (~에) 소질이 있는, 관심이 있는		
 inclined	4329	sense	adj	3	oewn-inclined__3.00.01..	oewn		기울어진, 경사진		
 inclined	4329	phrase		1		hand	inclined plane	경사면		
 inclined	4329	pattern		1	1	hand	be inclined to do	~하는 경향이 있다, ~하고 싶다		
@@ -40671,7 +40671,7 @@ stake	4450	sense	n	4	oewn-stake__1.10.00..	oewn		표지 말뚝	C
 stake	4450	sense	n	5	oewn-stake__1.06.01..	oewn		화형대	C	
 stake	4450	sense	vt	6	oewn-stake__2.41.00..	oewn		걸다, 위태롭게 하다		
 stake	4450	sense	vt	7	oewn-stake__2.33.00..	oewn		~에 돈을 걸다, ~에 내기를 걸다		
-stake	4450	sense	vt	8		hand		(권리를) 주장하다, 선점하다		
+stake	4450	sense	vt	8		hand		(stake a / one's claim의 꼴로) 권리를 주장하다, 선점하다		
 stake	4450	sense	vt	9	oewn-stake__2.35.00..	oewn		말뚝을 박아 표시하다		
 stake	4450	sense	vt	10	oewn-stake__2.35.01..	oewn		말뚝에 묶다		
 stake	4450	sense	vt	11	oewn-stake__2.35.02..	oewn		꼬챙이로 찔러 죽이다		
@@ -40909,7 +40909,7 @@ bet	4495	sense	vi	3	oewn-bet__2.33.00..	oewn		내기하다, 판돈을 걸다
 bet	4495	sense	vi	4	oewn-bet__2.32.00..	oewn		장담하다, 확신하다		
 bet	4495	sense	n	5	oewn-bet__1.04.00..	oewn		내기, 도박	C	
 bet	4495	sense	n	6	oewn-bet__1.21.00..	oewn		건 돈, 판돈	C	
-bet	4495	sense	n	7		hand		유망한 선택, 방안	C	
+bet	4495	sense	n	7		hand		(best / good / safe bet의 꼴로) 유망한 선택, 방안	C	
 bet	4495	sense	interj	8	L1576483-S1	wikidata		(구어) 물론이지, 좋아		
 bet	4495	phrase		1		hand	you bet	(구어) 물론이지, 그럼		
 bet	4495	phrase		2		hand	I bet ...	(구어) 분명 ~일 거야		
@@ -41007,7 +41007,7 @@ fur	4507	sense	n	2	oewn-fur__1.27.00..	oewn		모피, 털가죽	CU
 fur	4507	sense	n	3	oewn-fur__1.06.00..	oewn		모피 옷, 모피 코트	C	
 fur	4507	phrase		1		hand	make the fur fly	격렬한 싸움을 벌이다		
 owing	4508	sense	adj	1	oewn-owing__5.00.00.unpaid.00	oewn		미지급의, 밀린		
-owing	4508	sense	prep	2		hand		~ 때문에, ~으로 인하여		
+owing	4508	sense	prep	2		hand		(owing to의 꼴로) ~ 때문에, ~으로 인하여		
 owing	4508	pattern		1	2	hand	owing to A	A 때문에, A로 인하여		
 disturbance	4509	sense	n	1	oewn-disturbance__1.26.00..	oewn		소란, 난동	C	
 disturbance	4509	sense	n	2	oewn-disturbance__1.11.00..	oewn		방해, 장애	CU	
@@ -41147,7 +41147,7 @@ pop	4526	sense	vi	6	oewn-pop__2.30.03..	oewn		펑 터지다
 pop	4526	sense	vi	7	oewn-pop__2.39.00..	oewn		펑 소리를 내다		
 pop	4526	sense	vi	8	oewn-pop__2.38.00..	oewn		툭 튀어나오다		
 pop	4526	sense	vi	9	oewn-pop__2.33.00..	oewn		(총을) 탕탕 쏘다		
-pop	4526	sense	vi	10		hand		(구어) 잠깐 들르다, 잠깐 다녀오다		
+pop	4526	sense	vi	10		hand		(구어, pop in / out / over 등의 꼴로) 잠깐 들르다, 잠깐 다녀오다		
 pop	4526	sense	vi	11		hand		(색·디자인이) 도드라지다, 눈에 확 띄다		
 pop	4526	sense	vt	12	oewn-pop__2.30.04..	oewn		(풍선 등을) 터뜨리다		
 pop	4526	sense	vt	13	oewn-pop__2.35.05..	oewn		쏙 집어넣다, 얼른 넣다		
@@ -41972,7 +41972,7 @@ forecast	4676	sense	vt	4	oewn-forecast__2.32.01..	oewn		조짐을 보이다, 예
 forecast	4676	phrase		1		hand	weather forecast	일기예보		
 forecast	4676	pattern		1	2	hand	forecast that ...	…라고 예측하다, …라고 예보하다		
 radar	4677	sense	n	1	oewn-radar__1.06.00..	oewn		레이더	CU	
-radar	4677	sense	n	2		hand		관심 범위, 주목 대상	C	
+radar	4677	sense	n	2		hand		(on one's radar / under the radar의 꼴로) 관심 범위, 주목 대상	C	
 radar	4677	phrase		1		hand	under the radar	눈에 띄지 않게, 주목받지 않고		
 radar	4677	phrase		2		hand	fly under the radar	눈에 띄지 않고 지나가다		
 radar	4677	phrase		3		hand	on A's radar	A의 관심권에 있는		
@@ -42114,7 +42114,7 @@ prince	4709	sense	n	2		hand		(공국의) 군주, 공	C
 prince	4709	phrase		1		hand	crown prince	왕세자, 황태자		
 prince	4709	phrase		2		hand	Prince Charming	백마 탄 왕자, 이상적인 남성		
 sauce	4710	sense	n	1	oewn-sauce__1.13.00..	oewn		소스	CU	
-sauce	4710	sense	n	2		hand		(속어) 술	U	
+sauce	4710	sense	n	2		hand		(속어, the sauce의 꼴로) 술	U	
 sauce	4710	sense	vt	3	oewn-sauce__2.35.00..	oewn		~에 소스를 치다		
 sauce	4710	sense	vt	4	oewn-sauce__2.41.00..	oewn		~에게 건방지게 굴다		
 sauce	4710	sense	vt	5	oewn-sauce__2.30.00..	oewn		~에 풍미를 더하다, 흥을 돋우다		
@@ -42312,7 +42312,7 @@ charter	4747	phrase		1		hand	charter flight	전세기
 prey	4748	sense	n	1	oewn-prey__1.05.00..	oewn		먹잇감, 사냥감	U	
 prey	4748	sense	n	2	oewn-prey__1.18.00..	oewn		(공격·착취의) 희생물, 희생양	U	
 prey	4748	sense	vi	3		hand		(약자를) 등쳐먹다, 이용하다		
-prey	4748	sense	vi	4		hand		(마음을) 괴롭히다, 짓누르다		
+prey	4748	sense	vi	4		hand		(prey on A's mind의 꼴로) (마음을) 괴롭히다, 짓누르다		
 prey	4748	sense	vi	5	oewn-prey__2.34.10..	oewn		먹이로 삼다, 잡아먹다		
 prey	4748	phrase		1		hand	bird of prey	맹금		
 prey	4748	phrase		2		hand	beast of prey	맹수, 육식 동물		
@@ -43362,7 +43362,7 @@ coronary	4940	phrase		1		hand	coronary artery	관상동맥
 coronary	4940	phrase		2		hand	coronary heart disease	관상동맥 심장병		
 posted	4941	sense	adj	1	oewn-posted__3.44.00..	oewn		게시된, 공지된		
 posted	4941	sense	adj	2		hand		배치된, 파견된, 주재하는		
-posted	4941	sense	adj	3		hand		(소식을) 계속 전해 듣는		
+posted	4941	sense	adj	3		hand		(keep A posted의 꼴로) A에게 소식을 계속 알려 주다		
 posted	4941	phrase		1		hand	keep A posted	A에게 계속 소식을 알려 주다		
 tenant	4942	sense	n	1	oewn-tenant__1.18.00..	oewn		세입자	C	
 tenant	4942	sense	n	2	oewn-tenant__1.18.02..	oewn		(토지·건물의) 보유자	C	
@@ -44020,7 +44020,7 @@ folder	5078	sense	n	2	oewn-folder__1.06.00..	oewn		서류철, 서류 폴더	C
 folder	5078	sense	n	3	oewn-folder__1.10.00..	oewn		소책자, 팸플릿	C	
 strings	5079	sense	n	1	oewn-strings__1.14.00..	oewn		(오케스트라) 현악부	C	
 strings	5079	sense	n	2	oewn-strings__1.10.00..	oewn		(주로 복수) 조건, 요건	C	
-strings	5079	sense	n	3		hand		연줄, 배후 영향력	C	
+strings	5079	sense	n	3		hand		(pull strings의 꼴로) 연줄을 동원하다, 배후에서 영향력을 쓰다	C	
 strings	5079	phrase		1		hand	no strings attached	아무 조건 없이, 부담 없이		
 strings	5079	phrase		2		hand	pull strings	연줄을 이용하다, 뒤에서 손을 쓰다		
 strings	5079	phrase		3		hand	hold the purse strings	돈줄을 쥐고 있다		
@@ -45023,7 +45023,7 @@ enhancing	5312	sense	adj	1	L1461562-S1	wikidata		향상시키는, 높이는, 돋
 courtesy	5313	sense	n	1	oewn-courtesy__1.07.00..	oewn		예의, 공손함	U	
 courtesy	5313	sense	n	2	oewn-courtesy__1.04.00..	oewn		친절한 행위, 예의	C	
 courtesy	5313	sense	n	3	oewn-courtesy__1.10.00..	oewn		공손한 말, 예의 바른 말	C	
-courtesy	5313	sense	n	4		hand		(사진 등의) 제공, 호의	U	
+courtesy	5313	sense	n	4		hand		(courtesy of의 꼴로) ~이 제공한, ~의 호의로	U	
 courtesy	5313	sense	adj	5		hand		예의상의, 무료로 제공되는		
 courtesy	5313	phrase		1		hand	courtesy call	예의상 방문, 인사차 방문		
 courtesy	5313	phrase		2		hand	common courtesy	기본 예의		
@@ -46015,7 +46015,7 @@ hook	5521	sense	n	8	oewn-hook__1.04.02..	oewn		(골프) 왼쪽으로 휘는 샷	
 hook	5521	sense	n	9	oewn-hook__1.04.03..	oewn		(농구) 훅 슛	C	
 hook	5521	sense	vt	10	oewn-hook__2.35.00..	oewn		~을 갈고리로 걸다		
 hook	5521	sense	vt	11	oewn-hook__2.34.00..	oewn		~을 중독시키다		
-hook	5521	sense	vt	12		hand		(구어) 연결하다, 이어 주다		
+hook	5521	sense	vt	12		hand		(구어, hook up의 꼴로) 연결하다, 이어 주다		
 hook	5521	sense	vt	13	oewn-hook__2.35.01..	oewn		~을 낚아 올리다		
 hook	5521	sense	vt	14	oewn-hook__2.32.09..	oewn		~을 유인하다, 꾀어내다		
 hook	5521	sense	vt	15	oewn-hook__2.36.00..	oewn		~을 코바늘로 뜨다		
@@ -46084,12 +46084,12 @@ kick	5533	sense	vt	2	oewn-kick__2.35.01..	oewn		발로 차 보내다
 kick	5533	sense	vt	3	oewn-kick__2.34.00..	oewn		(나쁜 습관을) 끊다, 그만두다		
 kick	5533	sense	vt	4	oewn-kick__2.33.05..	oewn		(골을) 차 넣다		
 kick	5533	sense	vt	5		hand		(kick off의 꼴로) (행사 등을) 시작하다, 개시하다		
-kick	5533	sense	vt	6		hand		쫓아내다, 내쫓다		
+kick	5533	sense	vt	6		hand		(kick out의 꼴로) 쫓아내다, 내쫓다		
 kick	5533	sense	vi	7	oewn-kick__2.38.00..	oewn		발버둥 치다, 발길질하다		
 kick	5533	sense	vi	8	oewn-kick__2.38.01..	oewn		다리를 차 올리다		
 kick	5533	sense	vi	9	oewn-kick__2.32.00..	oewn		투덜거리다, 불평하다		
 kick	5533	sense	vi	10	oewn-kick__2.35.08..	oewn		반동으로 튀어 오르다		
-kick	5533	sense	vi	11		hand		(행사·경기가) 시작되다		
+kick	5533	sense	vi	11		hand		(kick off의 꼴로) (행사·경기가) 시작되다		
 kick	5533	sense	n	12	oewn-kick__1.04.00..	oewn		발길질, 차기	C	
 kick	5533	sense	n	13	oewn-kick__1.12.00..	oewn		재미, 짜릿함	C	
 kick	5533	sense	n	14	oewn-kick__1.09.00..	oewn		(술 등의) 짜릿한 자극	C	
@@ -46302,7 +46302,7 @@ blend	5580	sense	vi	5	oewn-blend__2.42.00..	oewn		어울리다, 조화를 이루
 blend	5580	phrase		1		hand	blend in (with A)	(A와) 어우러지다, 눈에 띄지 않다		
 blend	5580	phrase		2		hand	blend A in	A를 섞어 넣다		
 blend	5580	pattern		1	3	hand	blend A with B	A를 B와 섞다		
-accustomed	5581	sense	adj	1		hand		(~에) 익숙한, 길든		
+accustomed	5581	sense	adj	1		hand		(accustomed to의 꼴로) ~에 익숙한, 길든		
 accustomed	5581	sense	adj	2	oewn-accustomed__5.00.00.usual.00	oewn		늘 하던, 평소의		
 accustomed	5581	pattern		1	1	hand	accustomed to A / doing	A에 / ~하는 데 익숙한		
 institute	5582	sense	n	1	oewn-institute__1.14.00..	oewn		연구소, 협회	C	
@@ -46332,7 +46332,7 @@ definitive	5588	sense	adj	2	oewn-definitive__5.00.00.conclusive.00	oewn		결정�
 definitive	5588	sense	adj	3	oewn-definitive__5.00.00.explicit.00	oewn		명확한, 명시적인		
 colours	5589	sense	n	1	oewn-colours__1.06.01..	oewn		(학교 등의) 표지, 상징색	C	
 colours	5589	sense	n	2	oewn-colours__1.06.00..	oewn		국기	C	
-colours	5589	sense	n	3		hand		본색, 본심	C	
+colours	5589	sense	n	3		hand		(true colours의 꼴로) 본색, 본심	C	
 colours	5589	phrase		1		hand	with flying colours	훌륭한 성적으로, 거뜬히		
 statue	5590	sense	n	1	oewn-statue__1.06.00..	oewn		조각상, 동상	C	
 prohibit	5591	sense	vt	1	oewn-prohibit__2.32.00..	oewn		금지하다		
@@ -46795,7 +46795,7 @@ jazz	5692	sense	n	1	oewn-jazz__1.10.00..	oewn		재즈	U
 jazz	5692	sense	n	2	oewn-jazz__1.10.01..	oewn		재즈 댄스 음악	U	
 jazz	5692	sense	n	3	oewn-jazz__1.10.02..	oewn		(구어) 허튼소리, 빈말	U	
 jazz	5692	sense	vt	4	oewn-jazz__2.36.00..	oewn		재즈처럼 연주하다		
-jazz	5692	sense	vt	5		hand		(구어) 돋보이게 꾸미다, 활기 있게 하다		
+jazz	5692	sense	vt	5		hand		(구어, jazz up의 꼴로) 돋보이게 꾸미다, 활기 있게 하다		
 jazz	5692	phrase		1		hand	all that jazz	(구어) 그런 것들, 기타 등등		
 jazz	5692	phrase		2		hand	jazz A up	(구어) A를 활기차게 꾸미다		
 deadly	5693	sense	adj	1	oewn-deadly__5.00.01.fatal.00	oewn		치명적인, 죽음을 부르는		
@@ -47969,7 +47969,7 @@ intervene	5952	sense	vi	3	oewn-intervene__2.30.00..	oewn		(사건 사이에) 일
 intervene	5952	sense	vi	4	oewn-intervene__2.42.00..	oewn		사이에 놓이다, 끼어 있다		
 intervene	5952	pattern		1	1	hand	intervene in A	A에 개입하다		
 intervene	5952	pattern		2	1	hand	intervene to do	~하기 위해 개입하다		
-im	5953	sense	pron	1		hand		(방언) 그를, 그에게		
+im	5953	sense	pron	1		hand		(방언, 'im의 꼴로) 그를, 그에게		
 detective	5954	sense	n	1	oewn-detective__1.18.00..	oewn		형사, 수사관	C	
 detective	5954	sense	n	2	oewn-detective__1.18.01..	oewn		(사립) 탐정, 조사원	C	
 detective	5954	sense	adj	3	L744138-S1	wikidata		형사의, 탐정의		
@@ -48256,7 +48256,7 @@ applicability	6031	sense	n	1	oewn-applicability__1.24.00..	oewn		적용 가능�
 applicability	6031	pattern		1	1	hand	applicability to A	A에 대한 적용 가능성		
 steal	6032	sense	vt	1	oewn-steal__2.40.00..	oewn		훔치다, 몰래 가져가다		
 steal	6032	sense	vt	2		hand		(아이디어를) 도용하다, 가로채다		
-steal	6032	sense	vt	3		hand		슬쩍 ~하다, 몰래 ~하다		
+steal	6032	sense	vt	3		hand		(steal a glance / look / kiss의 꼴로) 슬쩍 ~하다, 몰래 ~하다		
 steal	6032	sense	vt	4	oewn-steal__2.33.00..	oewn		(야구) 도루하다		
 steal	6032	sense	vt	5		hand		(구어) 잠깐 빌리다		
 steal	6032	sense	vi	6		hand		도둑질하다, 훔치다		
@@ -48496,7 +48496,7 @@ directive	6079	sense	adj	2	oewn-directive__5.00.00.leading.00	oewn		지도하는
 trait	6080	sense	n	1	oewn-trait__1.07.00..	oewn		특성, 기질	C	
 trait	6080	sense	n	2		hand		(생물) 형질	C	
 fertilizer	6081	sense	n	1	oewn-fertilizer__1.27.00..	oewn		비료	CU	
-descended	6082	sense	adj	1		hand		~의 후손인, ~의 혈통을 이은		
+descended	6082	sense	adj	1		hand		(descended from의 꼴로) ~의 후손인, ~의 혈통을 이은		
 descended	6082	pattern		1	1	hand	descended from A	A의 후손인		
 skirt	6083	sense	n	1	oewn-skirt__1.06.00..	oewn		치마	C	
 skirt	6083	sense	n	2		hand		(드레스 등의) 아랫자락	C	
@@ -48714,7 +48714,7 @@ swear	6136	sense	vi	4	oewn-swear__2.32.00..	oewn		(법률) 선서하고 진술�
 swear	6136	sense	vt	5	oewn-swear__2.32.03..	oewn		(~라고) 맹세하다, 단언하다		
 swear	6136	sense	vt	6	oewn-swear__2.32.02..	oewn		~을 맹세하다		
 swear	6136	sense	vt	7	oewn-swear__2.31.10..	oewn		(구어) ~을 철석같이 믿다		
-swear	6136	sense	vt	8		hand		취임 선서를 시키다		
+swear	6136	sense	vt	8		hand		(swear in의 꼴로) 취임 선서를 시키다		
 swear	6136	sense	n	9	L1328510-S1	wikidata		욕설, 상스러운 말	C	
 swear	6136	phrase		1		hand	swear A in	A에게 취임 선서를 시키다		
 swear	6136	phrase		2		hand	swear by A	A를 철석같이 믿다		
@@ -48767,7 +48767,7 @@ poultry	6144	phrase		1		hand	poultry farm	양계장, 가금 농장
 delicious	6145	sense	adj	1	oewn-delicious__5.00.00.tasty.00	oewn		맛있는, 맛 좋은		
 delicious	6145	sense	adj	2	oewn-delicious__5.00.00.pleasing.00	oewn		(구어) 아주 즐거운, 통쾌한		
 pie	6146	sense	n	1	oewn-pie__1.13.00..	oewn		파이	CU	
-pie	6146	sense	n	2		hand		(나눠 가질) 몫, 전체 몫	C	
+pie	6146	sense	n	2		hand		(나눠 가질) 전체 몫, 파이	C	
 pie	6146	phrase		1		hand	pie in the sky	실현 불가능한 희망, 그림의 떡		
 pie	6146	phrase		2		hand	eat humble pie	굴욕을 감수하며 잘못을 인정하다		
 pie	6146	phrase		3		hand	easy as pie	(구어) 아주 쉬운		
@@ -48790,7 +48790,7 @@ preventive	6150	phrase		2		hand	preventive war	예방 전쟁
 yr	6151	sense	n	1		hand		(약어) 년, 해	C	
 photon	6152	sense	n	1	oewn-photon__1.17.00..	oewn		광자	C	
 divorced	6153	sense	adj	1	oewn-divorced__5.00.00.unmarried.00	oewn		이혼한		
-divorced	6153	sense	adj	2		hand		(현실 등과) 동떨어진, 단절된		
+divorced	6153	sense	adj	2		hand		(divorced from의 꼴로) (현실 등과) 동떨어진, 단절된		
 divorced	6153	phrase		1		hand	get divorced	이혼하다		
 divorced	6153	pattern		1	2	hand	divorced from A	A와 동떨어진, A와 단절된		
 sincere	6154	sense	adj	1	oewn-sincere__3.00.00..	oewn		진실한, 진심 어린		
@@ -49052,7 +49052,7 @@ coherence	6207	sense	n	1	oewn-coherence__1.07.00..	oewn		일관성, 논리적 �
 coherence	6207	sense	n	2	oewn-coherence__1.26.00..	oewn		응집, 결합	U	
 spaced	6208	sense	adj	1	oewn-spaced__3.00.00..	oewn		간격을 둔		
 spaced	6208	sense	adj	2	oewn-spaced__5.00.00.distributed.00	oewn		떨어져 있는		
-spaced	6208	sense	adj	3		hand		(구어) 멍한, 넋이 나간		
+spaced	6208	sense	adj	3		hand		(구어, spaced out의 꼴로) 멍한, 넋이 나간		
 sperm	6209	sense	n	1	oewn-sperm__1.08.00..	oewn		정자	C	
 sperm	6209	sense	n	2		hand		정액	U	
 sperm	6209	phrase		1		hand	sperm whale	향유고래		
@@ -49526,7 +49526,7 @@ closet	6337	sense	n	1	oewn-closet__1.06.03..	oewn		수납장, 벽장	C
 closet	6337	sense	n	2	oewn-closet__1.06.02..	oewn		옷장	C	
 closet	6337	sense	n	3	oewn-closet__1.06.00..	oewn		작은 개인 방, 밀실	C	
 closet	6337	sense	n	4	oewn-closet__1.06.01..	oewn		(영국) 화장실	C	
-closet	6337	sense	n	5		hand		(구어) 성 정체성을 숨긴 상태	C	
+closet	6337	sense	n	5		hand		(구어, in the closet의 꼴로) 성 정체성을 숨긴 상태	C	
 closet	6337	sense	vt	6	oewn-closet__2.35.00..	oewn		~을 (작은 방에) 가두다, 틀어박히게 하다		
 closet	6337	sense	adj	7		hand		숨은, 남몰래 하는		
 closet	6337	phrase		1		hand	come out of the closet	커밍아웃하다, 성 정체성을 밝히다		
@@ -49717,7 +49717,7 @@ insignificant	6376	sense	adj	3	oewn-insignificant__5.00.00.meaningless.00	oewn		
 stripped	6377	sense	adj	1	oewn-stripped__5.00.00.empty.00	oewn		텅 빈, 아무것도 없는		
 stripped	6377	sense	adj	2	oewn-stripped__5.00.00.minimal.00	oewn		군더더기 없는, 꼭 필요한 것만 갖춘		
 stripped	6377	sense	adj	3	oewn-stripped__5.00.00.unclothed.00	oewn		벌거벗은		
-stripped	6377	sense	adj	4		hand		~을 박탈당한, 빼앗긴		
+stripped	6377	sense	adj	4		hand		(stripped of의 꼴로) ~을 박탈당한, 빼앗긴		
 stripped	6377	pattern		1	4	hand	stripped of A	A를 박탈당한, 잃은		
 functionality	6378	sense	n	1	oewn-functionality__1.07.00..	oewn		기능, 기능성, 실용성	U	
 goddess	6379	sense	n	1	oewn-goddess__1.18.00..	oewn		여신	C	
@@ -50082,7 +50082,7 @@ corrective	6465	phrase		2		hand	corrective lens	교정용 렌즈
 corrective	6465	pattern		1	3	hand	a corrective to A	A를 바로잡는 것		
 moist	6466	sense	adj	1	oewn-moist__5.00.00.wet.01	oewn		촉촉한, 축축한, 약간 젖은		
 disadvantaged	6467	sense	adj	1	oewn-disadvantaged__5.00.00.underprivileged.00	oewn		불리한 환경의, 혜택받지 못한		
-disadvantaged	6467	sense	n	2		hand		사회적 약자, 소외 계층	C	
+disadvantaged	6467	sense	n	2		hand		(the disadvantaged의 꼴로) 사회적 약자, 소외 계층	C	
 nomination	6468	sense	n	1	oewn-nomination__1.04.00..	oewn		후보 지명, 추천	CU	
 nomination	6468	sense	n	2	oewn-nomination__1.26.00..	oewn		후보 자격, 지명된 상태	U	
 nomination	6468	sense	n	3	oewn-nomination__1.10.00..	oewn		지명 연설	C	
@@ -50320,7 +50320,7 @@ towel	6536	sense	n	1	oewn-towel__1.06.00..	oewn		수건, 타월	C
 towel	6536	sense	vt	2	oewn-towel__2.35.00..	oewn		수건으로 닦다		
 towel	6536	phrase		1		hand	throw in the towel	포기하다, 항복하다		
 tucked	6537	sense	adj	1	oewn-tucked__3.00.00..	oewn		단단히 접어 넣은, 덮어 놓은		
-tucked	6537	sense	adj	2		hand		외진 곳에 숨은, 깊숙이 자리한		
+tucked	6537	sense	adj	2		hand		(tucked away의 꼴로) 외진 곳에 숨은, 깊숙이 자리한		
 paste	6538	sense	vt	1		hand		(복사한 것을) 붙여 넣다		
 paste	6538	sense	vt	2	oewn-paste__2.35.01..	oewn		붙이다, 풀칠하다		
 paste	6538	sense	vt	3	oewn-paste__2.35.02..	oewn		발라서 덮다		
@@ -50597,7 +50597,7 @@ tomato	6608	sense	n	1	oewn-tomato__1.13.00..	oewn		토마토	C
 tomato	6608	sense	n	2	oewn-tomato__1.20.00..	oewn		토마토 식물, 토마토 작물	C	
 tomato	6608	phrase		1		hand	cherry tomato	방울토마토		
 weary	6609	sense	adj	1	oewn-weary__5.00.00.tired.00	oewn		지친, 피곤한		
-weary	6609	sense	adj	2		hand		~에 싫증 난, ~에 지친		
+weary	6609	sense	adj	2		hand		(weary of의 꼴로) ~에 싫증 난, ~에 지친		
 weary	6609	sense	vt	3	oewn-weary__2.29.00..	oewn		지치게 하다		
 weary	6609	sense	vi	4	oewn-weary__2.29.01..	oewn		싫증 나다, 지겨워하다		
 weary	6609	phrase		1		hand	world-weary	세상살이에 지친		
@@ -50818,7 +50818,7 @@ wax	6668	sense	vi	5	oewn-wax__2.30.01..	oewn		(달이) 차다
 wax	6668	sense	vi	6	oewn-wax__2.30.00..	oewn		(수치가) 오르다, 커지다		
 wax	6668	phrase		1		hand	wax lyrical / poetic (about A)	(A에 대해) 열변을 토하다, 신나게 늘어놓다		
 wax	6668	phrase		2		hand	wax and wane	차고 기울다, 흥망성쇠를 거듭하다		
-judging	6669	sense	vi	1		hand		~로 미루어 보아, ~로 판단하건대		
+judging	6669	sense	vi	1		hand		(judging by / from의 꼴로) ~로 미루어 보아, ~로 판단하건대		
 judging	6669	sense	n	2	oewn-judging__1.09.00..	oewn		판단 작용, 판단하기	U	
 judging	6669	sense	n	3		hand		심사, 판정	U	
 judging	6669	pattern		1	1	hand	judging by / from A	A로 판단하건대		
@@ -50954,7 +50954,7 @@ fork	6708	sense	n	4	oewn-fork__1.06.02..	oewn		쇠스랑, 포크	C
 fork	6708	sense	n	5	oewn-fork__1.08.00..	oewn		가랑이, 사타구니	C	
 fork	6708	sense	n	6		hand		(컴퓨터) 포크, 분기본	C	
 fork	6708	sense	vi	7	oewn-fork__2.30.00..	oewn		갈라지다, 나뉘다		
-fork	6708	sense	vt	8		hand		(구어) 돈을 내다, 거금을 치르다		
+fork	6708	sense	vt	8		hand		(구어, fork out / over의 꼴로) 돈을 내다, 거금을 치르다		
 fork	6708	sense	vt	9	oewn-fork__2.35.00..	oewn		쇠스랑으로 퍼 나르다		
 fork	6708	sense	vt	10	oewn-fork__2.33.00..	oewn		(체스) 두 말을 동시에 공격하다		
 fork	6708	sense	vt	11	oewn-fork__2.30.01..	oewn		포크 모양으로 벌리다		
@@ -51644,7 +51644,7 @@ journalism	6867	phrase		2		hand	yellow journalism	황색 언론, 선정적 언�
 journalism	6867	phrase		3		hand	citizen journalism	시민 저널리즘		
 tapped	6868	sense	adj	1		hand		도청된		
 tapped	6868	sense	adj	2	oewn-tapped__3.00.00..	oewn		액체를 빼내도록 구멍을 뚫은		
-tapped	6868	sense	adj	3		hand		(구어) 돈이 바닥난, 녹초가 된		
+tapped	6868	sense	adj	3		hand		(구어, tapped out의 꼴로) 돈이 바닥난, 녹초가 된		
 nationally	6869	sense	adv	1	oewn-nationally__4.02.00..	oewn		전국적으로		
 nationally	6869	sense	adv	2	oewn-nationally__4.02.02..	oewn		국가 전체의 관점에서		
 committing	6870	sense	n	1	L1402971-S1	wikidata		저지르기, 범행	C	
@@ -51785,7 +51785,7 @@ conceive	6895	sense	vt	1	oewn-conceive__2.36.00..	oewn		~을 구상하다, ~을 
 conceive	6895	sense	vt	2	oewn-conceive__2.29.00..	oewn		~을 임신하다, ~을 잉태하다		
 conceive	6895	sense	vt	3	oewn-conceive__2.31.00..	oewn		~라고 여기다, 생각하다		
 conceive	6895	sense	vi	4	oewn-conceive__2.29.00..	oewn		임신하다, 잉태하다		
-conceive	6895	sense	vi	5		hand		~을 상상하다, 생각해 내다		
+conceive	6895	sense	vi	5		hand		(conceive of의 꼴로) ~을 상상하다, 생각해 내다		
 conceive	6895	pattern		1	5	hand	conceive of A (as B)	A를 (B로) 상상하다, 생각하다		
 ultrasound	6896	sense	n	1	oewn-ultrasound__1.04.00..	oewn		초음파 검사	CU	
 ultrasound	6896	sense	n	2	oewn-ultrasound__1.19.00..	oewn		초음파	U	
@@ -51812,7 +51812,7 @@ rack	6903	sense	n	1	oewn-rack__1.06.00..	oewn		선반, 걸이	C
 rack	6903	sense	n	2	oewn-rack__1.13.00..	oewn		(고기) 갈비살	C	
 rack	6903	sense	n	3	oewn-rack__1.06.02..	oewn		고문대	C	
 rack	6903	sense	n	4	oewn-rack__1.04.00..	oewn		(말의) 질주 걸음	C	
-rack	6903	sense	vt	5		hand		(점수·빚 등을) 쌓다, 올리다		
+rack	6903	sense	vt	5		hand		(rack up의 꼴로) (점수·빚 등을) 쌓다, 올리다		
 rack	6903	sense	vt	6	oewn-rack__2.37.00..	oewn		(머리를) 쥐어짜다		
 rack	6903	sense	vt	7	oewn-rack__2.37.01..	oewn		괴롭히다, 고통을 주다		
 rack	6903	sense	vt	8	oewn-rack__2.35.02..	oewn		(당구공을) 틀에 넣다		
@@ -51903,7 +51903,7 @@ triangular	6919	sense	adj	1	oewn-triangular__5.00.00.angular.00	oewn		삼각형�
 triangular	6919	sense	adj	2		hand		삼자 간의		
 gastrointestinal	6920	sense	adj	1	oewn-gastrointestinal__3.01.00..	oewn		위장의, 위장관의		
 expectancy	6921	sense	n	1	oewn-expectancy__1.12.00..	oewn		기대, 기다림	U	
-expectancy	6921	sense	n	2		hand		기대 수명	CU	
+expectancy	6921	sense	n	2		hand		(life expectancy의 꼴로) 기대 수명	CU	
 expectancy	6921	sense	n	3	oewn-expectancy__1.09.00..	oewn		예상치, 기대치	CU	
 expectancy	6921	phrase		1		hand	life expectancy	기대 수명		
 mist	6922	sense	n	1	oewn-mist__1.19.00..	oewn		옅은 안개	CU	
@@ -51936,7 +51936,7 @@ delta	6927	sense	n	3		hand		(수학·과학) 변화량, 차이	C
 delta	6927	sense	n	4	oewn-delta__1.25.00..	oewn		삼각형 물체	C	
 sworn	6928	sense	adj	1	oewn-sworn__3.00.00..	oewn		선서한		
 sworn	6928	sense	adj	2	oewn-sworn__5.00.00.committed.00	oewn		맹세한, 서약한		
-sworn	6928	sense	adj	3		hand		(적이) 불구대천의, 철천지원수인		
+sworn	6928	sense	adj	3		hand		(sworn enemy의 꼴로) 불구대천의, 철천지원수인		
 sworn	6928	pattern		1	2	hand	sworn to A	A를 지키기로 맹세한		
 acetate	6929	sense	n	1	oewn-acetate__1.27.00..	oewn		아세트산염	C	
 acetate	6929	sense	n	2	oewn-acetate__1.06.00..	oewn		아세테이트 섬유	C	
@@ -51972,7 +51972,7 @@ fury	6933	phrase		2		hand	sound and fury	헛된 소란
 earnest	6934	sense	adj	1	oewn-earnest__5.00.00.sincere.00	oewn		진심 어린, 간절한		
 earnest	6934	sense	adj	2	oewn-earnest__5.00.00.serious.00	oewn		진지한, 심각한		
 earnest	6934	sense	adj	3	oewn-earnest__5.00.00.purposeful.00	oewn		진지하게 임하는, 열성적인		
-earnest	6934	sense	n	4		hand		진지함, 본격적임	U	
+earnest	6934	sense	n	4		hand		(in earnest의 꼴로) 진지하게, 본격적으로	U	
 earnest	6934	sense	n	5	oewn-earnest__1.21.00..	oewn		계약금, 보증금	CU	
 earnest	6934	phrase		1		hand	in earnest	진지하게, 본격적으로		
 brake	6935	sense	n	1	oewn-brake__1.06.00..	oewn		제동 장치, 브레이크	C	
@@ -52063,7 +52063,7 @@ adhesion	6959	sense	n	1	oewn-adhesion__1.07.00..	oewn		접착, 부착	U
 adhesion	6959	sense	n	2	oewn-adhesion__1.26.00..	oewn		(의학) 유착	C	
 adhesion	6959	sense	n	3	oewn-adhesion__1.04.00..	oewn		충성, 지지	U	
 waving	6960	sense	n	1	oewn-waving__1.10.00..	oewn		손짓, 손을 흔들어 보냄	C	
-fore	6961	sense	n	1		hand		전면, 두드러진 자리	U	
+fore	6961	sense	n	1		hand		(to the fore의 꼴로) 전면에, 두드러진 자리에	U	
 fore	6961	sense	n	2	oewn-fore__1.06.00..	oewn		뱃머리, 선수	U	
 fore	6961	sense	adj	3	oewn-fore__3.00.00..	oewn		(배의) 앞쪽의		
 fore	6961	sense	interj	4		hand		(골프) 공 조심		
@@ -52202,7 +52202,7 @@ bitch	6997	pattern		1	5	hand	bitch about A	A에 대해 투덜대다
 placebo	6998	sense	n	1	oewn-placebo__1.06.00..	oewn		위약, 가짜 약	C	
 placebo	6998	sense	n	2	oewn-placebo__1.04.00..	oewn		(가톨릭) 망자를 위한 저녁 기도	C	
 placebo	6998	phrase		1		hand	placebo effect	플라시보 효과, 위약 효과		
-centred	6999	sense	adj	1		hand		~을 중심으로 한, ~에 초점을 둔		
+centred	6999	sense	adj	1		hand		(centred on / A-centred의 꼴로) ~을 중심으로 한, ~에 초점을 둔		
 centred	6999	sense	adj	2	oewn-centred__5.00.01.central.01	oewn		중앙에 있는		
 centred	6999	pattern		1	1	hand	centred on / around A	A를 중심으로 한		
 incumbent	7000	sense	n	1	oewn-incumbent__1.18.00..	oewn		현직자, 재임자	C	
@@ -53097,7 +53097,7 @@ sermon	7204	sense	n	1	oewn-sermon__1.10.00..	oewn		설교	C
 sermon	7204	sense	n	2	oewn-sermon__1.10.01..	oewn		훈계, 잔소리	C	
 refrigerator	7205	sense	n	1	oewn-refrigerator__1.06.00..	oewn		냉장고	C	
 siege	7206	sense	n	1	oewn-siege__1.04.00..	oewn		포위, 포위 공격	C	
-siege	7206	sense	n	2		hand		집중 공격, 거센 압박	C	
+siege	7206	sense	n	2		hand		(under siege의 꼴로) 집중 공격을 받는, 거센 압박에 시달리는	C	
 siege	7206	phrase		1		hand	lay siege to A	A를 포위하다		
 siege	7206	phrase		2		hand	under siege	포위당한, 집중 공격을 받는		
 siege	7206	phrase		3		hand	siege mentality	피포위 의식, 피해 의식		
@@ -53380,7 +53380,7 @@ slaughter	7285	sense	vt	6		hand		(구어) 대파하다, 참패시키다
 slaughter	7285	phrase		1		hand	like a lamb to the slaughter	도살장에 끌려가는 양처럼, 무방비로		
 dotted	7286	sense	adj	1	oewn-dotted__5.00.00.patterned.00	oewn		점무늬가 있는, 점박이의		
 dotted	7286	sense	adj	2	oewn-dotted__5.00.00.broken.02	oewn		점선으로 된, 띄엄띄엄 있는		
-dotted	7286	sense	adj	3		hand		(~이) 점점이 흩어진, 여기저기 있는		
+dotted	7286	sense	adj	3		hand		(dotted with의 꼴로) ~이 점점이 흩어진, ~이 여기저기 있는		
 dotted	7286	phrase		1		hand	sign on the dotted line	계약서에 서명하다		
 dotted	7286	pattern		1	3	hand	dotted with A	A가 군데군데 흩어져 있다		
 wrath	7287	sense	n	1	oewn-wrath__1.12.00..	oewn		분노, 격노, 진노	U	
@@ -53929,7 +53929,7 @@ candy	7404	phrase		4		hand	candy bar	막대 초콜릿 과자
 candy	7404	phrase		5		hand	like taking candy from a baby	식은 죽 먹기처럼 쉬운		
 pitched	7405	sense	adj	1	oewn-pitched__3.44.00..	oewn		(소리가) ~한 음높이의		
 pitched	7405	sense	adj	2	oewn-pitched__5.00.00.inclined.01	oewn		경사진, 비스듬한		
-pitched	7405	sense	adj	3		hand		(싸움이) 격렬한, 정면 대결의		
+pitched	7405	sense	adj	3		hand		(pitched battle의 꼴로) (싸움이) 격렬한, 정면 대결의		
 pitched	7405	phrase		1		hand	high-pitched	(소리가) 높은, 날카로운		
 pitched	7405	phrase		2		hand	low-pitched	(소리가) 낮은		
 pitched	7405	phrase		3		hand	pitched battle	격전, 치열한 접전		
@@ -54350,7 +54350,7 @@ judiciary	7514	sense	n	1	oewn-judiciary__1.14.00..	oewn		사법부, 판사들	C
 judiciary	7514	sense	n	2	oewn-judiciary__1.14.01..	oewn		사법 제도, 사법 체계	C	
 flushed	7515	sense	adj	1	oewn-flushed__5.00.00.colored.00	oewn		상기된, 얼굴이 붉어진		
 flushed	7515	sense	adj	2	oewn-flushed__5.00.00.healthy.00	oewn		발그레한, 혈색 좋은		
-flushed	7515	sense	adj	3		hand		들뜬, 의기양양한		
+flushed	7515	sense	adj	3		hand		(flushed with A의 꼴로) (성공 등으로) 들뜬, 의기양양한		
 flushed	7515	pattern		1	3	hand	flushed with success / pride	성공[자부심]으로 들뜬		
 discourage	7516	sense	vt	1	oewn-discourage__2.37.00..	oewn		낙담시키다, 의욕을 꺾다		
 discourage	7516	sense	vt	2	oewn-discourage__2.32.02..	oewn		단념시키다, 말리다		
@@ -54522,7 +54522,7 @@ pardon	7562	sense	vt	2	oewn-pardon__2.32.00..	oewn		사면하다
 pardon	7562	sense	n	3	oewn-pardon__1.04.00..	oewn		용서	CU	
 pardon	7562	sense	n	4	oewn-pardon__1.10.00..	oewn		사면	C	
 pardon	7562	sense	interj	5	L1553085-S1	wikidata		네? 뭐라고요?		
-pardon	7562	sense	interj	6		hand		실례합니다, 죄송합니다		
+pardon	7562	sense	interj	6		hand		(pardon me의 꼴로) 실례합니다, 죄송합니다		
 pardon	7562	phrase		1		hand	I beg your pardon	죄송합니다, 뭐라고 하셨죠		
 pardon	7562	phrase		2		hand	pardon my French	(구어) 거친 말을 써서 미안하다		
 pardon	7562	pattern		1	1	hand	pardon A for B	B에 대해 A를 용서하다		
@@ -54836,7 +54836,7 @@ demise	7665	sense	vt	2	oewn-demise__2.40.00..	oewn		(법률) 임대하다, 유�
 pelvic	7666	sense	adj	1	oewn-pelvic__3.01.00..	oewn		골반의		
 examiner	7667	sense	n	1	oewn-examiner__1.18.01..	oewn		시험관, 출제자	C	
 examiner	7667	sense	n	2	oewn-examiner__1.18.00..	oewn		조사관, 심사관	C	
-examiner	7667	sense	n	3		hand		검시관	C	
+examiner	7667	sense	n	3		hand		(medical examiner의 꼴로) 검시관	C	
 fauna	7668	sense	n	1	oewn-fauna__1.14.00..	oewn		동물상, 동물군	CU	
 voiced	7669	sense	adj	1	oewn-voiced__5.00.01.spoken.00	oewn		말로 표현된, 입 밖에 낸		
 voiced	7669	sense	adj	2	oewn-voiced__3.00.00..	oewn		(음성학) 유성의		
@@ -54914,7 +54914,7 @@ mole	7691	sense	n	6	oewn-mole__1.06.00..	oewn		방파제	C
 mole	7691	phrase		1		hand	whack-a-mole	두더지 잡기식 되풀이 문제		
 sunk	7692	sense	adj	1	oewn-sunk__5.00.00.unsuccessful.00	oewn		몰락한, 끝장난		
 sunk	7692	sense	adj	2		hand		움푹 꺼진		
-sunk	7692	sense	adj	3		hand		(경제) 매몰된, 회수할 수 없는		
+sunk	7692	sense	adj	3		hand		(경제, sunk cost의 꼴로) 매몰된, 회수할 수 없는		
 sunk	7692	phrase		1		hand	sunk cost	(경제) 매몰 비용		
 staircase	7693	sense	n	1	oewn-staircase__1.06.00..	oewn		계단, 층계	C	
 decimal	7694	sense	adj	1	oewn-decimal__5.00.01.quantitative.00	oewn		십진법의, 10진의		
@@ -54927,7 +54927,7 @@ bail	7695	sense	n	2	oewn-bail__1.09.00..	oewn		보석, 보석 제도	U
 bail	7695	sense	vt	3	oewn-bail__2.41.00..	oewn		보석금을 내고 풀어 주다		
 bail	7695	sense	vt	4	oewn-bail__2.30.01..	oewn		(배의 물을) 퍼내다		
 bail	7695	sense	vt	5	oewn-bail__2.40.00..	oewn		(물건을) 맡기다, 위탁하다		
-bail	7695	sense	vt	6		hand		(곤경에서) 구제하다, 긴급 지원하다		
+bail	7695	sense	vt	6		hand		(bail out의 꼴로) (곤경에서) 구제하다, 긴급 지원하다		
 bail	7695	sense	vi	7		hand		(구어) 빠지다, 중도에 그만두다		
 bail	7695	phrase		1		hand	bail A out	A를 재정적으로 구제하다		
 bail	7695	phrase		2		hand	bail out	(비행기에서) 비상 탈출하다		
@@ -54950,7 +54950,7 @@ gen	7698	sense	n	2	oewn-gen__1.10.00..	oewn		(구어) 정보, 내막	U
 gen	7698	phrase		1		hand	Gen Z	젠지 세대		
 staging	7699	sense	n	1	oewn-staging__1.10.00..	oewn		(연극) 무대 상연, 연출	CU	
 staging	7699	sense	n	2		hand		(행사의) 개최, 진행	CU	
-staging	7699	sense	n	3		hand		(작전 전의) 집결지, 대기 장소	C	
+staging	7699	sense	n	3		hand		(staging area의 꼴로) (작전 전의) 집결지, 대기 장소	C	
 staging	7699	sense	n	4	oewn-staging__1.06.00..	oewn		비계, 가설 발판	U	
 staging	7699	sense	n	5	oewn-staging__1.04.01..	oewn		(로켓) 다단식 로켓의 단 분리	U	
 staging	7699	sense	n	6	oewn-staging__1.04.00..	oewn		역마차로 여행하기	U	
@@ -55066,7 +55066,7 @@ credentials	7731	sense	n	2	oewn-credentials__1.10.00..	oewn		자격증, 증명�
 credentials	7731	sense	n	3		hand		(컴퓨터) 로그인 정보, 인증 정보	C	
 tipped	7732	sense	adj	1	oewn-tipped__3.00.00..	oewn		끝이 달린		
 tipped	7732	sense	adj	2	oewn-tipped__5.00.00.inclined.01	oewn		기울어진		
-tipped	7732	sense	adj	3		hand		(~할 것으로) 유력한, 점쳐지는		
+tipped	7732	sense	adj	3		hand		(tipped to do / for A의 꼴로) (~할 것으로) 유력한, 점쳐지는		
 tipped	7732	pattern		1	3	hand	be tipped to do	~할 것으로 점쳐지다		
 lent	7733	sense	n	1	oewn-lent__1.28.00..	oewn		사순절	U	
 cruelty	7734	sense	n	1	oewn-cruelty__1.12.00..	oewn		잔인함, 냉혹함	U	
@@ -55536,7 +55536,7 @@ mansion	7870	sense	n	1	oewn-mansion__1.06.00..	oewn		대저택	C
 wipe	7871	sense	vt	1	oewn-wipe__2.35.00..	oewn		닦다, 훔치다		
 wipe	7871	sense	vt	2		hand		(얼룩·눈물 등을) 닦아 내다		
 wipe	7871	sense	vt	3		hand		(데이터·기록을) 지우다		
-wipe	7871	sense	vt	4		hand		완전히 없애다, 전멸시키다		
+wipe	7871	sense	vt	4		hand		(wipe out의 꼴로) 완전히 없애다, 전멸시키다		
 wipe	7871	sense	n	5	oewn-wipe__1.04.00..	oewn		닦기, 훔치기	C	
 wipe	7871	sense	n	6		hand		물티슈	C	
 wipe	7871	phrase		1		hand	wipe A out	A를 전멸시키다, 완전히 없애다		
@@ -55888,8 +55888,8 @@ whip	7970	sense	vt	3	oewn-whip__2.33.00..	oewn		(구어) 완패시키다, 이기
 whip	7970	sense	vt	4	oewn-whip__2.35.02..	oewn		(바람·비가) 세차게 때리다, 후려치다		
 whip	7970	sense	vt	5	oewn-whip__2.32.00..	oewn		혹평하다, 호되게 비난하다		
 whip	7970	sense	vt	6		hand		휙 꺼내다, 잽싸게 빼내다		
-whip	7970	sense	vt	7		hand		(구어) (음식 등을) 뚝딱 만들어 내다		
-whip	7970	sense	vt	8		hand		(감정을) 부추기다, 불러일으키다		
+whip	7970	sense	vt	7		hand		(구어, whip up의 꼴로) (음식 등을) 뚝딱 만들어 내다		
+whip	7970	sense	vt	8		hand		(whip up의 꼴로) (감정을) 부추기다, 불러일으키다		
 whip	7970	sense	vi	9	oewn-whip__2.38.00..	oewn		휙휙 흔들리다, 휘날리다		
 whip	7970	sense	vi	10		hand		휙 움직이다, 홱 돌다		
 whip	7970	sense	n	11	oewn-whip__1.06.00..	oewn		채찍	C	
@@ -56046,7 +56046,7 @@ unaffected	8017	sense	adj	4	oewn-unaffected__3.00.01..	oewn		꾸밈없는, 자�
 unaffected	8017	pattern		1	1	hand	unaffected by A	A의 영향을 받지 않은		
 squared	8018	sense	adj	1		hand		제곱한, 제곱의		
 squared	8018	sense	adj	2	oewn-squared__5.00.00.square.00	oewn		네모반듯한		
-squared	8018	sense	adj	3		hand		(구어) 잘 정리된, 준비가 다 된		
+squared	8018	sense	adj	3		hand		(구어, squared away의 꼴로) 잘 정리된, 준비가 다 된		
 squared	8018	sense	adj	4		hand		모눈이 그려진		
 disparity	8019	sense	n	1	oewn-disparity__1.07.00..	oewn		격차, 불균형	CU	
 disparity	8019	pattern		1	1	hand	disparity between A and B	A와 B 사이의 격차		
@@ -56086,7 +56086,7 @@ pickup	8027	sense	n	7	oewn-pickup__1.06.01..	oewn		(축음기) 카트리지	C
 pickup	8027	sense	n	8	oewn-pickup__1.18.00..	oewn		즉석 만남 상대	C	sexual
 pickup	8027	sense	n	9	oewn-pickup__1.06.02..	oewn		(축음기) 톤암	C	
 pickup	8027	sense	n	10	oewn-pickup__1.10.00..	oewn		(구어) 체포 영장, 구금 영장	C	
-pickup	8027	sense	n	11		hand		(구어) 작업 멘트, 수작 거는 말	C	
+pickup	8027	sense	n	11		hand		(구어, pickup line의 꼴로) 작업 멘트, 수작 거는 말	C	
 pickup	8027	phrase		1		hand	pickup game	즉석 경기, 동네 경기		
 schematic	8028	sense	adj	1	oewn-schematic__5.00.00.nonrepresentational.00	oewn		도식적인, 단순화한		
 schematic	8028	sense	n	2	oewn-schematic__1.06.00..	oewn		도식, 회로도	C	
@@ -56205,7 +56205,7 @@ battered	8059	sense	adj	3		hand		튀김옷을 입혀 튀긴
 diligence	8060	sense	n	1	oewn-diligence__1.07.00..	oewn		근면, 부지런함	U	
 diligence	8060	sense	n	2	oewn-diligence__1.07.01..	oewn		성실, 주의 깊음	U	
 diligence	8060	sense	n	3	oewn-diligence__1.04.00..	oewn		정성 어린 노력	C	
-diligence	8060	sense	n	4		hand		(법률·경영) 실사, 주의 의무	U	
+diligence	8060	sense	n	4		hand		(due diligence의 꼴로) (법률·경영) 실사, 주의 의무	U	
 annealing	8061	sense	n	1	oewn-annealing__1.04.00..	oewn		(금속·유리의) 풀림, 소둔	U	
 ta	8062	sense	interj	1		hand		(영국, 구어) 고마워		
 intangible	8063	sense	adj	1	oewn-intangible__3.00.00..	oewn		만질 수 없는, 감각으로 알 수 없는		
@@ -56502,7 +56502,7 @@ sack	8153	sense	n	7	oewn-sack__1.25.00..	oewn		주머니 모양의 공간	C
 sack	8153	sense	n	8	oewn-sack__1.13.00..	oewn		스페인산 백포도주	U	
 sack	8153	sense	n	9	oewn-sack__1.06.03..	oewn		여성용 헐렁한 재킷	C	
 sack	8153	sense	n	10	oewn-sack__1.06.01..	oewn		헐렁한 원피스	C	
-sack	8153	sense	n	11		hand		(구어) 잠자리, 침대	U	
+sack	8153	sense	n	11		hand		(구어, the sack의 꼴로) 잠자리, 침대	U	
 sack	8153	sense	n	12		hand		(미식축구) 쿼터백 태클	C	
 sack	8153	sense	vt	13	oewn-sack__2.41.00..	oewn		해고하다		
 sack	8153	sense	vt	14	oewn-sack__2.40.00..	oewn		약탈하다		
@@ -56547,7 +56547,7 @@ periodical	8165	sense	n	1	oewn-periodical__1.10.00..	oewn		정기 간행물, 정
 periodical	8165	sense	adj	2	oewn-periodical__3.00.00..	oewn		주기적인, 정기적인		
 chord	8166	sense	n	1	oewn-chord__1.10.00..	oewn		화음	C	
 chord	8166	sense	n	2	oewn-chord__1.25.00..	oewn		(기하) 현	C	
-chord	8166	sense	n	3		hand		(비유) 심금, 공감	C	
+chord	8166	sense	n	3		hand		(비유, strike / touch a chord의 꼴로) 심금, 공감	C	
 chord	8166	sense	vt	4	oewn-chord__2.36.00..	oewn		(현악기에) 화음을 연주하다		
 chord	8166	sense	vt	5	oewn-chord__2.30.00..	oewn		조화를 이루다, 화음을 맞추다		
 chord	8166	phrase		1		hand	strike a chord (with A)	(A의) 공감을 불러일으키다, 심금을 울리다		
@@ -56569,7 +56569,7 @@ haul	8172	sense	vt	2	oewn-haul__2.35.00..	oewn		~을 실어 나르다
 haul	8172	sense	vt	3		hand		(사람을) 억지로 끌고 가다		
 haul	8172	sense	n	4	oewn-haul__1.23.00..	oewn		(한 번에) 거둬들인 것, 어획량, 압수량	C	
 haul	8172	sense	n	5	oewn-haul__1.04.00..	oewn		끌기, 끌어당기기	C	
-haul	8172	sense	n	6		hand		(먼) 거리, 오랜 기간	C	
+haul	8172	sense	n	6		hand		(long haul의 꼴로) 먼 거리, 오랜 기간	C	
 haul	8172	phrase		1		hand	for the long haul	장기적으로, 오랫동안		
 haul	8172	phrase		2		hand	haul A up (before B)	A를 (B에) 불러 문책하다		
 weeping	8173	sense	n	1	oewn-weeping__1.04.00..	oewn		울음, 눈물 흘림	U	
@@ -56763,7 +56763,7 @@ sanitary	8218	sense	adj	2		hand		보건 위생의, 위생 시설의
 sanitary	8218	phrase		1		hand	sanitary napkin / pad	생리대		
 economist	8219	sense	n	1	oewn-economist__1.18.00..	oewn		경제학자	C	
 ante	8220	sense	n	1	oewn-ante__1.21.00..	oewn		(포커) 앤티	C	
-ante	8220	sense	n	2		hand		(걸린) 판돈, 위험·요구 수준	C	
+ante	8220	sense	n	2		hand		(up / raise the ante의 꼴로) (걸린) 판돈, 위험·요구 수준	C	
 ante	8220	sense	vt	3	oewn-ante__2.33.00..	oewn		판돈을 걸다		
 ante	8220	phrase		1		hand	up the ante	판돈을 올리다, (요구·위험) 수준을 높이다		
 ante	8220	phrase		2		hand	ante up	돈을 내놓다, 몫을 내다		
@@ -56834,7 +56834,7 @@ pagan	8244	sense	n	2	oewn-pagan__1.18.02..	oewn		쾌락만 좇는 사람	C
 pagan	8244	sense	adj	3	oewn-pagan__5.00.00.irreligious.00	oewn		이교도의		
 compass	8245	sense	n	1	oewn-compass__1.06.00..	oewn		나침반	C	
 compass	8245	sense	n	2	oewn-compass__1.06.01..	oewn		컴퍼스, 제도용 컴퍼스	C	
-compass	8245	sense	n	3		hand		(도덕적) 판단 기준, 지침	C	
+compass	8245	sense	n	3		hand		(moral compass의 꼴로) 도덕적 판단 기준, 도덕관념	C	
 compass	8245	sense	n	4	oewn-compass__1.07.00..	oewn		범위, 영역	C	
 compass	8245	sense	n	5	oewn-compass__1.09.00..	oewn		능력의 한계	C	
 compass	8245	sense	vt	6	oewn-compass__2.41.00..	oewn		(고어) 이루다, 달성하다		
@@ -56979,7 +56979,7 @@ exquisite	8282	sense	adj	1	oewn-exquisite__5.00.00.beautiful.00	oewn		매우 아
 exquisite	8282	sense	adj	2		hand		(맛·솜씨 등이) 더없이 훌륭한		
 exquisite	8282	sense	adj	3	oewn-exquisite__5.00.00.elegant.00	oewn		정교하고 세련된, 고급스러운		
 exquisite	8282	sense	adj	4	oewn-exquisite__5.00.00.intense.00	oewn		극심한, 예리한		
-abide	8283	sense	vi	1		hand		(규칙·결정을) 따르다, 준수하다		
+abide	8283	sense	vi	1		hand		(abide by의 꼴로) (규칙·결정을) 따르다, 준수하다		
 abide	8283	sense	vi	2	oewn-abide__2.42.01..	oewn		머무르다, 거주하다		
 abide	8283	sense	vt	3	oewn-abide__2.31.00..	oewn		참다, 견디다		
 abide	8283	phrase		1		hand	abide by A	(규칙·결정을) 따르다, 지키다		
@@ -57032,7 +57032,7 @@ preach	8297	pattern		1	1	hand	preach to A (about B)	A에게 (B에 대해) 설교
 mitochondrial	8298	sense	adj	1	L37460-S1	wikidata		미토콘드리아의		
 sideways	8299	sense	adv	1	oewn-sideways__4.02.03..	oewn		옆으로, 옆 방향으로, 한쪽으로		
 sideways	8299	sense	adv	2	oewn-sideways__4.02.01..	oewn		옆에서, 비스듬히		
-sideways	8299	sense	adv	3		hand		(구어) 잘못되어, 틀어져		
+sideways	8299	sense	adv	3		hand		(구어, go sideways의 꼴로) 잘못되다, 틀어지다		
 sideways	8299	sense	adj	4	oewn-sideways__5.00.00.oblique.00	oewn		옆으로 기운, 비스듬한		
 sideways	8299	phrase		1		hand	look at A sideways	A를 곁눈질하다, 수상쩍게 보다		
 insisting	8300	sense	n	1	oewn-insisting__1.10.00..	oewn		끈질긴 요구, 졸라 댐	U	
@@ -57100,7 +57100,7 @@ resection	8318	sense	n	1	oewn-resection__1.04.00..	oewn		절제, 절제술	C
 improperly	8319	sense	adv	1	oewn-improperly__4.02.00..	oewn		부적절하게, 잘못되게		
 competency	8320	sense	n	1	oewn-competency__1.07.00..	oewn		능력, 역량	CU	
 competency	8320	phrase		1		hand	core competency	핵심 역량		
-topped	8321	sense	adj	1		hand		~을 얹은, ~을 위에 올린		
+topped	8321	sense	adj	1		hand		(topped with의 꼴로) ~을 얹은, ~을 위에 올린		
 topped	8321	sense	adj	2	oewn-topped__3.00.00..	oewn		꼭대기가 ~한		
 ss	8322	sense	n	1	oewn-ss__1.14.00..	oewn		나치 친위대	C	
 ss	8322	sense	n	2		hand		(배 이름 앞에서) 증기선	C	
@@ -57457,7 +57457,7 @@ educator	8427	sense	n	1	oewn-educator__1.18.00..	oewn		교육자	C
 cleaner	8428	sense	n	1	oewn-cleaner__1.18.00..	oewn		청소부, 청소하는 사람	C	
 cleaner	8428	sense	n	2	oewn-cleaner__1.06.00..	oewn		세제, 세척제	CU	
 cleaner	8428	sense	n	3		hand		청소기, 세척기	C	
-cleaner	8428	sense	n	4		hand		세탁소	C	
+cleaner	8428	sense	n	4		hand		(the cleaner's / cleaners의 꼴로) 세탁소	C	
 cleaner	8428	sense	n	5	oewn-cleaner__1.18.01..	oewn		세탁소 주인	C	
 cleaner	8428	phrase		1		hand	vacuum cleaner	진공청소기		
 symbolism	8429	sense	n	1	oewn-symbolism__1.10.00..	oewn		상징 체계, 상징	U	
@@ -57574,7 +57574,7 @@ doped	8471	sense	adj	3	oewn-doped__5.00.00.treated.00	oewn		불순물을 넣은,
 pyramid	8472	sense	n	1		hand		피라미드	C	
 pyramid	8472	sense	n	2	oewn-pyramid__1.25.00..	oewn		각뿔, 피라미드 모양	C	
 pyramid	8472	sense	n	3		hand		피라미드형 구조, 계층 구조	C	
-pyramid	8472	sense	n	4		hand		피라미드 사기, 다단계 사기	C	
+pyramid	8472	sense	n	4		hand		(pyramid scheme의 꼴로) 피라미드 사기, 다단계 사기	C	
 pyramid	8472	sense	n	5	oewn-pyramid__1.21.00..	oewn		(주식) 피라미드식 매입	C	
 pyramid	8472	sense	vi	6	oewn-pyramid__2.30.00..	oewn		급격히 불어나다, 점점 커지다		
 pyramid	8472	sense	vi	7	oewn-pyramid__2.40.00..	oewn		(주식을) 피라미드식으로 매입하다		
@@ -58078,7 +58078,7 @@ tar	8640	phrase		2		hand	tar and feather A	A에게 타르를 바르고 깃털을
 etiology	8641	sense	n	1	oewn-etiology__1.11.00..	oewn		(의학) 병인, 발병 원인	CU	
 etiology	8641	sense	n	2	oewn-etiology__1.09.00..	oewn		인과론, 원인 연구	U	
 peeled	8642	sense	adj	1		hand		껍질을 벗긴		
-peeled	8642	sense	adj	2		hand		(눈을) 크게 뜨고 살피는		
+peeled	8642	sense	adj	2		hand		(keep one's eyes peeled의 꼴로) 눈을 크게 뜨고 살피다		
 peeled	8642	sense	adj	3	oewn-peeled__5.00.00.unclothed.00	oewn		(구어) 완전히 벌거벗은		
 peeled	8642	phrase		1		hand	keep one's eyes peeled	눈을 크게 뜨고 살피다, 잘 지켜보다		
 glacial	8643	sense	adj	1	oewn-glacial__3.01.00..	oewn		빙하의, 빙하에서 생긴		
@@ -58340,7 +58340,7 @@ categorical	8722	sense	adj	2	oewn-categorical__3.01.00..	oewn		범주의, 범주
 categorical	8722	phrase		1		hand	categorical imperative	정언 명령		
 enforceable	8723	sense	adj	1	oewn-enforceable__3.00.00..	oewn		집행 가능한, 강제할 수 있는		
 anomalous	8724	sense	adj	1	oewn-anomalous__5.00.00.abnormal.00	oewn		이례적인, 변칙적인		
-geared	8725	sense	adj	1		hand		~에 맞춘, ~을 겨냥한		
+geared	8725	sense	adj	1		hand		(geared to / toward의 꼴로) ~에 맞춘, ~을 겨냥한		
 geared	8725	sense	adj	2	oewn-geared__3.00.00..	oewn		기어가 달린		
 geared	8725	pattern		1	1	hand	geared to / toward A	A에 맞춰진, A를 겨냥한		
 rainbow	8726	sense	n	1	oewn-rainbow__1.17.00..	oewn		무지개	C	
@@ -58445,7 +58445,7 @@ psychoanalysis	8756	sense	n	1	oewn-psychoanalysis__1.04.00..	oewn		정신분석	
 photocopying	8757	sense	n	1	L1530194-S1	wikidata		복사, 사진 복사	U	
 correctness	8758	sense	n	1	oewn-correctness__1.07.01..	oewn		정확성, 사실 부합	U	
 correctness	8758	sense	n	2	oewn-correctness__1.07.02..	oewn		예의범절, 사회적 규범 준수	U	
-correctness	8758	sense	n	3		hand		정치적 올바름	U	
+correctness	8758	sense	n	3		hand		(political correctness의 꼴로) 정치적 올바름	U	
 contemplate	8759	sense	vt	1	oewn-contemplate__2.31.02..	oewn		~을 고민하다, ~을 진지하게 생각하다		
 contemplate	8759	sense	vt	2	oewn-contemplate__2.39.00..	oewn		응시하다, 골똘히 바라보다		
 contemplate	8759	sense	vi	3	oewn-contemplate__2.31.01..	oewn		곰곰이 생각하다, 숙고하다		
@@ -58684,7 +58684,7 @@ southwestern	8816	sense	adj	1	oewn-southwestern__5.00.00.south.00	oewn		남서�
 southwestern	8816	sense	adj	2	oewn-southwestern__5.00.00.western.02	oewn		미국 남서부의		
 scare	8817	sense	vt	1	oewn-scare__2.37.00..	oewn		겁주다, 무섭게 하다		
 scare	8817	sense	vt	2	oewn-scare__2.37.04..	oewn		기를 꺾다, 주눅 들게 하다		
-scare	8817	sense	vt	3		hand		겁주어 쫓아내다		
+scare	8817	sense	vt	3		hand		(scare away / off의 꼴로) 겁주어 쫓아내다		
 scare	8817	sense	vi	4		hand		겁먹다, 놀라다		
 scare	8817	sense	n	5	oewn-scare__1.12.00..	oewn		갑작스러운 공포, 겁먹음	C	
 scare	8817	sense	n	6	oewn-scare__1.26.00..	oewn		공포, 공황	C	
@@ -58746,7 +58746,7 @@ fuller	8835	sense	proper	2	L1596311-S1	wikidata		풀러
 fuller	8835	sense	n	3	oewn-fuller__1.18.00..	oewn		직물 가공공	C	
 parametric	8836	sense	adj	1	oewn-parametric__3.01.00..	oewn		매개변수의, 파라미터의		
 liking	8837	sense	n	1	oewn-liking__1.12.00..	oewn		좋아함, 애호	CU	
-liking	8837	sense	n	2		hand		취향, 마음에 듦	U	
+liking	8837	sense	n	2		hand		(to / for one's liking의 꼴로) 취향, 마음에 듦	U	
 liking	8837	phrase		1		hand	take a liking to A	A가 마음에 들기 시작하다		
 liking	8837	phrase		2		hand	to A's liking	A의 마음에 드는		
 liking	8837	phrase		3		hand	too ... for A's liking	A의 취향에는 너무 ~한		
@@ -58897,7 +58897,7 @@ confines	8878	sense	n	1	oewn-confines__1.07.00..	oewn		범위, 경계 안	C
 confines	8878	pattern		1	1	hand	within the confines of A	A의 범위 안에서		
 niece	8879	sense	n	1	oewn-niece__1.18.00..	oewn		조카딸, 여자 조카	C	
 frown	8880	sense	vi	1	oewn-frown__2.29.00..	oewn		얼굴을 찌푸리다, 눈살을 찌푸리다		
-frown	8880	sense	vi	2		hand		(~을) 못마땅해하다, 탐탁지 않게 여기다		
+frown	8880	sense	vi	2		hand		(frown on / upon A의 꼴로) A를 못마땅해하다, A를 탐탁지 않게 여기다		
 frown	8880	sense	n	3	oewn-frown__1.10.00..	oewn		찡그린 얼굴, 찌푸린 표정	C	
 frown	8880	phrase		1		hand	frown on / upon A	A를 못마땅해하다		
 frown	8880	pattern		1	1	hand	frown at A	A를 보고 얼굴을 찌푸리다		
@@ -59134,7 +59134,7 @@ dissection	8962	sense	n	1	oewn-dissection__1.04.01..	oewn		절개, 해부	CU
 dissection	8962	sense	n	2	oewn-dissection__1.04.02..	oewn		세부 분석, 면밀한 검토	CU	
 nodding	8963	sense	n	1		hand		고개를 끄덕임	C	
 nodding	8963	sense	adj	2	oewn-nodding__5.00.00.unerect.00	oewn		아래로 늘어진		
-nodding	8963	sense	adj	3		hand		얼굴만 아는 정도의, 얕은		
+nodding	8963	sense	adj	3		hand		(a nodding acquaintance의 꼴로) 얼굴만 아는 사이, 얕은 지식		
 nodding	8963	phrase		1		hand	a nodding acquaintance (with A)	(A와) 얼굴만 아는 사이		
 coupon	8964	sense	n	1	oewn-coupon__1.10.00..	oewn		쿠폰, 상품권	C	
 coupon	8964	sense	n	2		hand		(금융) 채권 이자, 이표	C	
@@ -59489,7 +59489,7 @@ jam	9072	sense	n	2		hand		교통 체증, 정체	C
 jam	9072	sense	n	3	oewn-jam__1.14.00..	oewn		인파	C	
 jam	9072	sense	n	4	oewn-jam__1.26.00..	oewn		곤경, 궁지	C	
 jam	9072	sense	n	5	oewn-jam__1.04.00..	oewn		전파 방해	CU	
-jam	9072	sense	n	6		hand		(구어) 최애곡, 제일 좋아하는 것	C	
+jam	9072	sense	n	6		hand		(구어, one's jam의 꼴로) 최애곡, 제일 좋아하는 것	C	
 jam	9072	sense	vi	7	oewn-jam__2.35.01..	oewn		걸려서 움직이지 않다		
 jam	9072	sense	vi	8	oewn-jam__2.38.00..	oewn		몰려들다, 가득 채우다		
 jam	9072	sense	vi	9		hand		즉흥 연주하다		
@@ -59525,7 +59525,7 @@ sparkling	9078	phrase		2		hand	sparkling wine	스파클링 와인, 발포성 포
 mildly	9079	sense	adv	1	oewn-mildly__4.02.00..	oewn		약간, 다소		
 mildly	9079	sense	adv	2	oewn-mildly__4.02.02..	oewn		온화하게, 부드럽게		
 mildly	9079	phrase		1		hand	to put it mildly	좋게 말해서, 줄잡아 말해도		
-modelled	9080	sense	adj	1		hand		~을 본뜬, ~을 모델로 한		
+modelled	9080	sense	adj	1		hand		(modelled on의 꼴로) ~을 본뜬, ~을 모델로 한		
 modelled	9080	sense	adj	2	oewn-modelled__5.00.01.shapely.00	oewn		조각처럼 뚜렷한		
 modelled	9080	pattern		1	1	hand	be modelled on / after A	A를 본떠 만들어지다		
 anthropological	9081	sense	adj	1	oewn-anthropological__3.01.00..	oewn		인류학의		
@@ -59977,7 +59977,7 @@ vanilla	9225	sense	adj	5	oewn-vanilla__5.00.00.plain.01	oewn		꾸밈없는, 평�
 vanilla	9225	phrase		1		hand	plain vanilla	평범한, 특별한 것 없는		
 tandem	9226	sense	n	1	oewn-tandem__1.07.00..	oewn		앞뒤로 줄지어 늘어선 배열	C	
 tandem	9226	sense	n	2	oewn-tandem__1.06.00..	oewn		2인용 자전거	C	
-tandem	9226	sense	adv	3		hand		(함께 쓰여) 나란히, 협력하여, 동시에		
+tandem	9226	sense	adv	3		hand		(in tandem의 꼴로) 나란히, 협력하여, 동시에		
 tandem	9226	sense	adv	4	oewn-tandem__4.02.00..	oewn		앞뒤로 줄지어, 일렬로		
 tandem	9226	phrase		1		hand	in tandem (with A)	(A와) 함께, 협력하여		
 functionally	9227	sense	adv	1	oewn-functionally__4.02.00..	oewn		기능상으로		
@@ -60086,7 +60086,7 @@ conduit	9251	sense	n	1	oewn-conduit__1.06.00..	oewn		관, 도관	C
 conduit	9251	sense	n	2		hand		(정보·자금 등의) 통로, 매개체	C	
 propriety	9252	sense	n	1	oewn-propriety__1.07.00..	oewn		예의 바름, 적절함	U	
 elapsed	9253	sense	adj	1	oewn-elapsed__3.44.00..	oewn		(시간이) 지난, 흘러간		
-fueled	9254	sense	adj	1		hand		~에 부추겨진, ~로 촉발된		
+fueled	9254	sense	adj	1		hand		(A-fueled / fueled by A의 꼴로) ~에 부추겨진, ~로 촉발된		
 fueled	9254	sense	adj	2	oewn-fueled__3.00.00..	oewn		연료로 작동하는		
 impair	9255	sense	vt	1	oewn-impair__2.30.00..	oewn		손상시키다, 약화시키다		
 dichotomy	9256	sense	n	1	oewn-dichotomy__1.14.00..	oewn		이분법, 양분	C	
@@ -60147,7 +60147,7 @@ cytoplasmic	9273	sense	adj	1	oewn-cytoplasmic__3.01.00..	oewn		세포질의
 ridden	9274	sense	adj	1	L1482422-S1	wikidata		가득 찬, 시달리는		
 ridden	9274	pattern		1	1	hand	A-ridden	A로 가득한, A에 시달리는		
 axe	9275	sense	n	1	oewn-axe__1.06.00..	oewn		도끼	C	
-axe	9275	sense	n	2		hand		해고, 감원, 삭감	C	
+axe	9275	sense	n	2		hand		(the axe의 꼴로) 해고, 감원, 삭감	C	
 axe	9275	sense	vt	3	oewn-axe__2.30.00..	oewn		(계획·예산 등을) 없애다, 중단하다		
 axe	9275	sense	vt	4	oewn-axe__2.35.00..	oewn		도끼로 패다, 쪼개다		
 axe	9275	phrase		1		hand	have an axe to grind	속셈이 있다, 따로 노리는 것이 있다		
@@ -60369,8 +60369,8 @@ vividly	9345	sense	adv	1	oewn-vividly__4.02.00..	oewn		생생하게, 선명하�
 tick	9346	sense	vt	1	oewn-tick__2.31.00..	oewn		(목록에) 체크하다, 표시하다		
 tick	9346	sense	vt	2	oewn-tick__2.39.00..	oewn		(시간을) 째깍거리며 알리다		
 tick	9346	sense	vi	3	oewn-tick__2.39.00..	oewn		똑딱거리다, 째깍거리다		
-tick	9346	sense	vi	4		hand		(사람이) 움직이다, 행동하다		
-tick	9346	sense	vi	5		hand		(수치가) 소폭 오르다, 소폭 내리다		
+tick	9346	sense	vi	4		hand		(what makes A tick의 꼴로) A를 움직이게 하는 것, A가 그렇게 행동하는 이유		
+tick	9346	sense	vi	5		hand		(tick up / down의 꼴로) (수치가) 소폭 오르다 / 내리다		
 tick	9346	sense	n	6	oewn-tick__1.05.00..	oewn		진드기	C	
 tick	9346	sense	n	7	oewn-tick__1.10.00..	oewn		(영국) 체크 표시, 확인 표시	C	
 tick	9346	sense	n	8	oewn-tick__1.11.00..	oewn		똑딱거리는 소리	C	
@@ -60937,7 +60937,7 @@ chef	9527	phrase		2		hand	pastry chef	제과 담당 요리사, 파티시에
 ultrasonic	9528	sense	adj	1	oewn-ultrasonic__5.00.00.inaudible.00	oewn		초음파의		
 reconciled	9529	sense	adj	1		hand		화해한		
 reconciled	9529	sense	adj	2	oewn-reconciled__5.00.00.consistent.00	oewn		조화를 이룬, 양립하는		
-reconciled	9529	sense	adj	3		hand		(~을) 체념하고 받아들인		
+reconciled	9529	sense	adj	3		hand		(reconciled to의 꼴로) ~을 체념하고 받아들인		
 reconciled	9529	pattern		1	3	hand	be reconciled to A	A를 체념하고 받아들이다		
 deterrent	9530	sense	n	1	oewn-deterrent__1.09.00..	oewn		억제력, 억지 수단, 저해 요인	C	
 deterrent	9530	sense	adj	2	oewn-deterrent__5.00.00.preventive.00	oewn		억제하는, 저지하는		
@@ -61383,7 +61383,7 @@ cleansing	9654	phrase		1		hand	ethnic cleansing	인종 청소
 porcelain	9655	sense	n	1	oewn-porcelain__1.06.00..	oewn		도자기	U	
 porcelain	9655	phrase		1		hand	porcelain skin	도자기처럼 매끈한 피부		
 jeopardy	9656	sense	n	1	oewn-jeopardy__1.26.00..	oewn		위험, 위기	U	
-jeopardy	9656	sense	n	2		hand		(법) 이중 처벌, 일사부재리	U	
+jeopardy	9656	sense	n	2		hand		(법, double jeopardy의 꼴로) 이중 처벌, 일사부재리	U	
 jeopardy	9656	pattern		1	1	hand	in jeopardy	위험에 처한, 위태로운		
 jeopardy	9656	pattern		2	1	hand	put A in jeopardy	A를 위험에 빠뜨리다		
 idealized	9657	sense	adj	1	oewn-idealized__5.00.00.perfect.00	oewn		이상화된, 이상적인		
@@ -61392,7 +61392,7 @@ sweater	9659	sense	n	1	oewn-sweater__1.06.00..	oewn		스웨터	C
 sweater	9659	sense	n	2	oewn-sweater__1.18.00..	oewn		땀이 많은 사람	C	
 slain	9660	sense	adj	1	oewn-slain__5.00.01.dead.01	oewn		살해된, 죽은		
 slain	9660	sense	n	2	oewn-slain__1.14.00..	oewn		죽은 사람들, 희생자	C	
-poised	9661	sense	adj	1		hand		~할 태세인, ~할 준비가 된		
+poised	9661	sense	adj	1		hand		(poised to do / for A의 꼴로) ~할 태세인, ~할 준비가 된		
 poised	9661	sense	adj	2	oewn-poised__5.00.00.balanced.00	oewn		균형 잡힌, 곧 움직일 듯한		
 poised	9661	sense	adj	3	oewn-poised__5.00.00.composed.00	oewn		침착한, 차분한		
 poised	9661	pattern		1	1	hand	poised to do	~할 태세이다, 막 ~하려 하다		
@@ -61490,7 +61490,7 @@ greedy	9694	pattern		1	1	hand	greedy for A	A에 욕심을 내는, A를 탐내는
 rotten	9695	sense	adj	1	oewn-rotten__5.00.00.stale.00	oewn		썩은, 악취 나는		
 rotten	9695	sense	adj	2	oewn-rotten__5.00.03.bad.00	oewn		형편없는, 엉망인		
 rotten	9695	sense	adj	3		hand		못된, 비열한		
-rotten	9695	sense	adv	4		hand		(구어) 몹시, 지나치게		
+rotten	9695	sense	adv	4		hand		(구어, spoil / fancy A rotten의 꼴로) 몹시, 지나치게		
 rotten	9695	phrase		1		hand	spoil A rotten	A를 오냐오냐해서 버릇없게 만들다		
 rotten	9695	phrase		2		hand	rotten apple	(무리를 물들이는) 나쁜 사람		
 rotten	9695	phrase		3		hand	rotten to the core	속속들이 썩은		
@@ -62025,7 +62025,7 @@ flaw	9858	phrase		2		hand	tragic flaw	(문학) 비극적 결함
 flourishing	9859	sense	adj	1	oewn-flourishing__5.00.00.successful.00	oewn		번창하는, 번성하는		
 intellectually	9860	sense	adv	1	oewn-intellectually__4.02.00..	oewn		지적으로, 지능 면에서		
 owl	9861	sense	n	1	oewn-owl__1.05.00..	oewn		올빼미	C	
-owl	9861	sense	n	2		hand		올빼미형 인간, 밤에 활동하는 사람	C	
+owl	9861	sense	n	2		hand		(night owl의 꼴로) 올빼미형 인간, 밤에 활동하는 사람	C	
 owl	9861	phrase		1		hand	night owl	올빼미족, 밤샘형 인간		
 patterned	9862	sense	adj	1	oewn-patterned__3.00.00..	oewn		무늬가 있는		
 malnutrition	9863	sense	n	1	oewn-malnutrition__1.26.00..	oewn		영양실조, 영양 불량	U	
@@ -62190,7 +62190,7 @@ vest	9905	phrase		3		hand	close to the vest	(미국) 속내를 감춘 채, 비�
 vest	9905	pattern		1	3	hand	vest A in B	A를 B에게 부여하다, 맡기다		
 vest	9905	pattern		2	4	hand	vest A with B	A에게 B를 부여하다		
 crawling	9906	sense	n	1	oewn-crawling__1.04.00..	oewn		기어가기, 포복	U	
-crawling	9906	sense	adj	2		hand		(~이) 우글거리는, 득실거리는		
+crawling	9906	sense	adj	2		hand		(crawling with의 꼴로) (~이) 우글거리는, 득실거리는		
 crawling	9906	pattern		1	2	hand	crawling with A	A로 우글거리는		
 casing	9907	sense	n	1	oewn-casing__1.06.01..	oewn		외장, 케이스	C	
 casing	9907	sense	n	2		hand		탄피	C	
@@ -62470,7 +62470,7 @@ socket	9987	sense	n	3	oewn-socket__1.06.01..	oewn		(부품이 끼워지는) 구�
 socket	9987	phrase		1		hand	ball-and-socket joint	절구 관절		
 cookie	9988	sense	n	1	oewn-cookie__1.13.00..	oewn		쿠키, 비스킷	C	
 cookie	9988	sense	n	2	oewn-cookie__1.10.00..	oewn		쿠키(웹사이트 기록 파일)	C	
-cookie	9988	sense	n	3		hand		(구어) (어떤 성격의) 사람, 녀석	C	
+cookie	9988	sense	n	3		hand		(구어, tough / smart cookie의 꼴로) (어떤 성격의) 사람, 녀석	C	
 cookie	9988	sense	n	4	oewn-cookie__1.18.00..	oewn		(목장·야영지의) 요리사	C	
 cookie	9988	phrase		1		hand	tough cookie	(구어) 만만치 않은 사람, 강인한 사람		
 cookie	9988	phrase		2		hand	smart cookie	(구어) 똑똑한 사람		
@@ -62520,6 +62520,6 @@ prop	10000	sense	n	3	oewn-prop__1.06.01..	oewn		프로펠러	C
 prop	10000	sense	n	4		hand		(구어) 칭찬, 인정	C	
 prop	10000	sense	n	5		hand		(미국) 주민발의안	C	
 prop	10000	sense	vt	6	oewn-prop__2.35.00..	oewn		받치다, 괴다, 기대어 세우다		
-prop	10000	sense	vt	7		hand		(경제·정권을) 떠받치다, 지탱해 주다		
+prop	10000	sense	vt	7		hand		(prop up의 꼴로) (경제·정권을) 떠받치다, 지탱해 주다		
 prop	10000	phrase		1		hand	prop A up	A를 떠받치다, 지탱하다		
 prop	10000	pattern		1	6	hand	prop A against B	A를 B에 기대어 세우다		

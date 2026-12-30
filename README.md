@@ -26,7 +26,7 @@ What makes it different from other free English-Korean word lists:
 | Patterns | 4,818 |
 | Links from an inflected form to its headword (`forms.tsv`) | 2,303 |
 
-Release 2026.12.1, built from dictionary release `en-2026.12.7`.
+Release 2026.12.2, built from dictionary release `en-2026.12.8`.
 
 ### What is not in it
 
