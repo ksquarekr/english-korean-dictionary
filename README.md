@@ -21,12 +21,12 @@ What makes it different from other free English-Korean word lists:
 | | Count |
 |---|---|
 | Headwords | 10,000 |
-| Sense lines | 42,267 |
+| Sense lines | 39,087 |
 | Phrases | 15,439 |
 | Patterns | 4,818 |
 | Links from an inflected form to its headword (`forms.tsv`) | 2,303 |
 
-Release 2026.12.2, built from dictionary release `en-2026.12.8`.
+Release 2026.12.3, built from dictionary release `en-2026.12.9`.
 
 ### What is not in it
 
@@ -68,9 +68,7 @@ One entry of `data/en-ko.jsonl`:
 {"word": "able", "rank": 313,
  "senses": [
   {"pos": "adj", "ko": "~할 수 있는, 능력이 있는", "src": "oewn", "id": "oewn-able__3.00.00.."},
-  {"pos": "adj", "ko": "유능한, 능숙한", "src": "oewn", "id": "oewn-able__5.00.00.competent.00"},
-  {"pos": "adj", "ko": "(타고난) 역량이 있는, 재능 있는", "src": "oewn", "id": "oewn-able__5.00.00.capable.00"},
-  {"pos": "adj", "ko": "건강한, 건장한", "src": "oewn", "id": "oewn-able__5.00.00.fit.01"}],
+  {"pos": "adj", "ko": "유능한, 능숙한", "src": "oewn", "id": "oewn-able__5.00.00.competent.00"}],
  "phrases": [
   {"en": "able-bodied", "ko": "몸이 건강한, 장애가 없는", "type": "collocation"}],
  "patterns": [

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.3
+
+A third AI pass: one reader checked every line, a second looked at every entry for missing and repeated meanings, and a separate judge decided on each complaint. Built from dictionary release `en-2026.12.9`.
+
+- 39,087 sense lines, down from 42,267: wrong lines, repeated lines, and meanings a reader would practically never meet are gone.
+- Several hundred missing meanings added.
+- Meanings that hold only in a set phrase now name it in many more entries.
+- The Korean README named the wrong version (2026.12.1) in the last release.
+
 ## 2026.12.2
 
 Built from dictionary release `en-2026.12.8`.
