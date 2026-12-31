@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.6
+
+A small correction. Built from dictionary release `en-2026.12.12`.
+
+- *weed*, *pot*, and *nickel* no longer give slang for drugs, which the README says this dataset leaves out. The slang had come in with 2026.12.3; *nickel* had it from the first release.
+- *fix* as a noun now gives the everyday use (a coffee fix) in place of a drug dose.
+
 ## 2026.12.5
 
 A pass for missing meanings. Built from dictionary release `en-2026.12.11`.

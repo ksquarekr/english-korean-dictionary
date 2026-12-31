@@ -36071,7 +36071,7 @@ fix	3777	sense	vt	10	oewn-fix__2.33.00..	oewn		(구어) ~을 혼내 주다, 복�
 fix	3777	sense	vt	11	oewn-fix__2.30.02..	oewn		(조직·사진·염료를) 고정하다, 정착시키다		
 fix	3777	sense	vi	12	oewn-fix__2.36.02..	oewn		(미국 남부·구어, be fixing to do의 꼴로) ~할 참이다		
 fix	3777	sense	n	13	oewn-fix__1.04.00..	oewn		수리, 해결책	C	
-fix	3777	sense	n	14		hand		(구어) (마약 등의) 1회분, 꼭 필요한 것	C	
+fix	3777	sense	n	14		hand		(구어) (커피 등) 없으면 못 견디는 것	C	
 fix	3777	sense	n	15	oewn-fix__1.26.00..	oewn		곤경, 궁지	C	
 fix	3777	sense	n	16	oewn-fix__1.04.02..	oewn		위치 확인, (정확한) 파악	C	
 fix	3777	sense	n	17		hand		(경기·선거 등의) 조작, 짜고 치기	C	
@@ -36799,15 +36799,14 @@ continuously	3898	sense	adv	1	oewn-continuously__4.02.00..	oewn		끊임없이, �
 pot	3899	sense	n	1	oewn-pot__1.06.00..	oewn		냄비, 솥	C	
 pot	3899	sense	n	2		hand		주전자, 단지, 항아리	C	
 pot	3899	sense	n	3	oewn-pot__1.06.04..	oewn		화분	C	
-pot	3899	sense	n	4		hand		(구어) 마리화나, 대마초	U	
-pot	3899	sense	n	5	oewn-pot__1.21.00..	oewn		판돈, 공동 기금, 모은 돈	C	
-pot	3899	sense	n	6	oewn-pot__1.23.00..	oewn		한 냄비 분량	C	
-pot	3899	sense	n	7	oewn-pot__1.23.01..	oewn		(영국·구어, pots of의 꼴로) 다량의, 많은	C	
-pot	3899	sense	n	8	oewn-pot__1.06.01..	oewn		(구어) 변기, 요강	C	
-pot	3899	sense	n	9	oewn-pot__1.08.00..	oewn		(속어) 불룩 나온 배	C	
-pot	3899	sense	n	10	oewn-pot__1.06.02..	oewn		가변 저항기	C	
-pot	3899	sense	vt	11	oewn-pot__2.35.00..	oewn		화분에 심다		
-pot	3899	sense	vt	12		hand		(당구) 공을 포켓에 넣다		
+pot	3899	sense	n	4	oewn-pot__1.21.00..	oewn		판돈, 공동 기금, 모은 돈	C	
+pot	3899	sense	n	5	oewn-pot__1.23.00..	oewn		한 냄비 분량	C	
+pot	3899	sense	n	6	oewn-pot__1.23.01..	oewn		(영국·구어, pots of의 꼴로) 다량의, 많은	C	
+pot	3899	sense	n	7	oewn-pot__1.06.01..	oewn		(구어) 변기, 요강	C	
+pot	3899	sense	n	8	oewn-pot__1.08.00..	oewn		(속어) 불룩 나온 배	C	
+pot	3899	sense	n	9	oewn-pot__1.06.02..	oewn		가변 저항기	C	
+pot	3899	sense	vt	10	oewn-pot__2.35.00..	oewn		화분에 심다		
+pot	3899	sense	vt	11		hand		(당구) 공을 포켓에 넣다		
 pot	3899	phrase		1		hand	go to pot	엉망이 되다, 망가지다		
 pot	3899	phrase		2		hand	the pot calling the kettle black	자기 허물은 모르고 남을 탓하다		
 pot	3899	phrase		3		hand	sweeten the pot	판돈을 올리다, 조건을 더 좋게 하다		
@@ -46136,7 +46135,6 @@ favourable	5781	sense	adj	4	oewn-favourable__5.00.00.propitious.00	oewn		길조�
 favourable	5781	pattern		1	1	hand	favourable to A	A에 호의적인, A에 찬성하는		
 nickel	5782	sense	n	1	oewn-nickel__1.21.00..	oewn		5센트짜리 동전	C	
 nickel	5782	sense	n	2	oewn-nickel__1.27.00..	oewn		니켈	U	
-nickel	5782	sense	n	3	oewn-nickel__1.21.01..	oewn		(속어, nickel bag의 꼴로) 5달러어치 마약	C	
 nickel	5782	phrase		1		hand	nickel-and-dime	푼돈의, 소규모의, 하찮은		
 nickel	5782	phrase		2		hand	nickel-and-dime A	A에게서 푼돈을 자꾸 뜯어내다		
 vendor	5783	sense	n	1	oewn-vendor__1.18.00..	oewn		판매자, 판매업체, 노점상	C	
@@ -48716,13 +48714,12 @@ sailing	6422	phrase		1		hand	smooth sailing	순조로운 진행
 sailing	6422	phrase		2		hand	plain sailing	(영국) 순탄한 진행		
 sailing	6422	phrase		3		hand	sailing ship	범선		
 weed	6423	sense	n	1	oewn-weed__1.20.00..	oewn		잡초	C	
-weed	6423	sense	n	2		hand		(구어) 대마초, 마리화나	U	
-weed	6423	sense	n	3		hand		수초, 물풀	U	
-weed	6423	sense	n	4	oewn-weed__1.06.01..	oewn		(widow's weeds의 꼴로) (과부의) 상복	C	
-weed	6423	sense	n	5		hand		(영국·구어) 약골, 겁쟁이	C	
-weed	6423	sense	vt	6	oewn-weed__2.30.00..	oewn		~의 잡초를 뽑다		
-weed	6423	sense	vt	7		hand		(weed out의 꼴로) (불필요한 것을) 가려내 없애다, 솎아 내다		
-weed	6423	sense	vi	8	oewn-weed__2.30.00..	oewn		잡초를 뽑다		
+weed	6423	sense	n	2		hand		수초, 물풀	U	
+weed	6423	sense	n	3	oewn-weed__1.06.01..	oewn		(widow's weeds의 꼴로) (과부의) 상복	C	
+weed	6423	sense	n	4		hand		(영국·구어) 약골, 겁쟁이	C	
+weed	6423	sense	vt	5	oewn-weed__2.30.00..	oewn		~의 잡초를 뽑다		
+weed	6423	sense	vt	6		hand		(weed out의 꼴로) (불필요한 것을) 가려내 없애다, 솎아 내다		
+weed	6423	sense	vi	7	oewn-weed__2.30.00..	oewn		잡초를 뽑다		
 weed	6423	phrase		1		hand	weed A out	A를 솎아 내다, 걸러 내다		
 dye	6424	sense	n	1	oewn-dye__1.27.00..	oewn		염료, 염색약	CU	
 dye	6424	sense	vt	2	oewn-dye__2.30.00..	oewn		염색하다, 물들이다		

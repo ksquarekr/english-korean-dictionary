@@ -21,12 +21,12 @@ What makes it different from other free English-Korean word lists:
 | | Count |
 |---|---|
 | Headwords | 10,000 |
-| Sense lines | 40,591 |
+| Sense lines | 40,588 |
 | Phrases | 15,439 |
 | Patterns | 4,818 |
 | Links from an inflected form to its headword (`forms.tsv`) | 2,303 |
 
-Release 2026.12.5, built from dictionary release `en-2026.12.11`.
+Release 2026.12.6, built from dictionary release `en-2026.12.12`.
 
 ### What is not in it
 
@@ -35,7 +35,7 @@ Release 2026.12.5, built from dictionary release `en-2026.12.11`.
   sense that is normally capitalized (*may*, 5월).
 - **Plain inflected forms** (*children*, *went*, *walks*), unless the form has meanings of its own (*men*, *left*).
   `forms.tsv` links some forms to their headword, but it is not a full inflection table: use a lemmatizer.
-- **Drug slang** (*pot* or *weed* as marijuana).
+- **Slang names for drugs** (*pot* or *weed* as marijuana).
 - **Pronunciations, English definitions, and example sentences.**
 
 ## The full dictionary
